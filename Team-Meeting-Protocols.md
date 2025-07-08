@@ -111,6 +111,7 @@ Database Engineering required -
   - 1st Sep - Tests
 - Ite #6-7-8-9
   - 31st Oct - Feat deadline
+- Ite #10-11
   - Final project report 
   - Final presentation ​
     
