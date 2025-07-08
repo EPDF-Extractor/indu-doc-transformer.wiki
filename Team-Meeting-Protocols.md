@@ -54,3 +54,61 @@
 1. How numbers in connections are formed?
 2. How it is intended to use VectorDB?
 3. Tables????
+
+# Iteration 1&2 - Meeting 08.07. 
+
+## Discussion
+
+### Agenda (Meeting Plan)
+1. Review&Close iteration #1
+1. Analyze the documents
+2. Start the requirement elicitation: create interview questions (decide on elicitation type) - interview 
+3. Define milestones and iterations
+
+### Questions
+Contact Tina on teams to create a group?
+Add to the list of questions: XML documents request
+Pages which have overview: what does that mean?
+Our goal:
+- what final output should look like?
+
+& - means document is attached
+
+### Analyze the documents:
+- Base Alt: use tables 
+(+) reliable
+(-) tables are inconsistent through the document
+- Alt: use links to create a tree
+(+) much easier than parsing tables
+(-) how stable are links?
+- Alt: use document structure - build the tree based on it
+(+) Simple
+(-) not enough
+- Alt: use levels- extract tags based on regex and build tree based on layers 
+(+) Simple
+(-) might be not enough
+
+Database Engineering required - 
+
+### Artifacts (also come as milestones):
+Ite #1
+- 7th July - Initial Project Setup
+- 7th July - Initial Project Plan 
+Ite #2
+- 14th July - Interview Questions
+- 21st July - Initial Requirements Document
+Ite #3
+- Requirements - 10th Aug
+- Initial architecture document - 10th Aug
+- Initial Quality Mangement Plan - 10th Aug
+Ite #4&5
+- 1st Sep - MVP
+- 1st Sep - CI/CD setup
+- 1st Sep - Tests
+Ite #6-7-8-9
+- 31st Oct - Feat deadline
+- Final project report 
+- Final presentation ​
+    
+        
+        
