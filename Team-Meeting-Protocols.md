@@ -8,7 +8,7 @@
 ### Objects 
 
 ### Levels  
-- WTF are leves???
+- What are leves???
   - = functional aspect
   - + product aspect
   - - scatial aspect
