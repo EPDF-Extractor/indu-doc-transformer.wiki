@@ -4,8 +4,9 @@ These user requirements outline the core functionalities the system must provide
 
 ## Definitions
 
-External Processor (EP) - any external program, which uses the system.
+**External Processor (EP)** - any external program, which uses the system.
 (source email 14.07, 5)
+
 The priority lies in data that supports identifying devices and their connectivity relevant for virtual commissioning
 
 ## User Stories
@@ -35,34 +36,34 @@ And eventually, all additional information discovered per object
 	- **UF3.1** The system must extract from structured data (tables) (source email 14.07, 5) – structured == tables????
 	- **UF3.2** The system must extract from unstructured data (any other object related information mentioned not in the tables) 
 - **UF4** The system must extract following information for each object for External Processor:
-	- **UF4.1** Name (source: email 14.07, XML)
-	- **UF4.2** ID (source: email 14.07, XML) 
-- **UF4.3** Prefix (== Separator (???)) (source: email 14.07, XML)
-	- UF4.4 Device type (sensor, actuator) _(is there more?) (source: email 14.07, 5)_
-- **UF4.5** Page references where the object was found
-	- UF4.6 Other existing attributes:
-	- UF4.6.1 Image references
-	- UF4.6.2 Connections
-	- _(source: email 14.07, 5; XML; example PDF)_
+  - **UF4.1** Name (source: email 14.07, XML)
+  - **UF4.2** ID (source: email 14.07, XML) 
+  - **UF4.3** Prefix (== Separator (???)) (source: email 14.07, XML)
+  - **UF4.4** Device type (sensor, actuator) _(is there more?) (source: email 14.07, 5)_
+  - **UF4.5** Page references where the object was found
+  - **UF4.6** Other existing attributes:
+    - **UF4.6.1** Image references
+    - **UF4.6.2** Connections
+  - _(source: email 14.07, 5; XML; example PDF)_
 - **UF5** The system must extract following information for each connection for External Processor:
-	- **UF5.1** Connection endpoints (From/To, “von/bis”):
-		- **UF5.1.1** Target Designations (Object from, Object to)
-		- **UF5.1.2** Connection points (pin from, pin to)
-      - **UF5.1.3** Terminal Designation (Object this)
-      - _(source: project task presentation, pg. 4)_
-- **UF5.2** Conductor(s)
-- **UF5.3** Cable name
-	- **UF5.4** Cable type
-	- **UF5.5** Number of cores (Adern)
-	- **UF5.6** Diameter
-	- **UF5.7** Length
-	- **UF5.8** Comment
+  - **UF5.1** Connection endpoints (From/To, “von/bis”):
+    - **UF5.1.1** Target Designations (Object from, Object to)
+    - **UF5.1.2** Connection points (pin from, pin to)
+    - **UF5.1.3** Terminal Designation (Object this)
+    - _(source: project task presentation, pg. 4)_
+  - **UF5.2** Conductor(s)
+  - **UF5.3** Cable name
+  - **UF5.4** Cable type
+  - **UF5.5** Number of cores (Adern)
+  - **UF5.6** Diameter
+  - **UF5.7** Length
+  - **UF5.8** Comment
   - _(focus on the "Kabelübersicht")_
   - _(source: email 14.07, 3)_
 - **UF6** Before export the system must provide a preview of extracted data for _(??? - if it is non-human?). (source email 14.07, 2)_
-- **UF6.1** Preview must show the object hierarchy (similar to the "Betriebsmittelbaum" structure in the PDF)
-- **UF6.2** Page references where the objects were found
-- **UF6.3** All information discovered per object
+  - **UF6.1** Preview must show the object hierarchy (similar to the "Betriebsmittelbaum" structure in the PDF)
+  - **UF6.2** Page references where the objects were found
+  - **UF6.3** All information discovered per object
 - **UF7** The system must allow configurable separators (e.g., &, =, +) for level detection.
 	- **UF7.1** Separators must have type (e.g., plant, component). _(??? Level == Separator - Define configurable types per level (e.g., plant, component)) (source: project task presentation, pg. 7)_
 	- **UF7.2** Separators must consist of one or combination of symbols.
@@ -71,12 +72,12 @@ And eventually, all additional information discovered per object
 	- **UF7.5** Allow custom selection and ordering of levels in the export _(??)(source: project task presentation, pg. 7)_
 	- _The question is, is the hierarchy of separators kept from the initial PDF? Do I define a hierarchy of separators before parsing or before export? Type is linked to the separator or to the level or ?_
 - **UF8** The system should allow enhancement of object data:
-- **UF8.1** Add custom attributes to objects.
-- **UF8.2** Define relations between objects.
+  - **UF8.1** Add custom attributes to objects.
+  - **UF8.2** Define relations between objects.
 
 - **UF9** The system must generate export:
-	- **UF9.1** JSON export.
-- **UF9.2** XML export.
+  - **UF9.1** JSON export.
+  - **UF9.2** XML export.
 - **UF10** The system must have following export structure:
 	- **UF10.1** A tree of objects.
 	- **UF10.2** An object can have any number of attributes.
@@ -86,7 +87,7 @@ And eventually, all additional information discovered per object
 - **UC3** The system must be under MIT License
 - **UC4** The system must allow customization of pdf processing behavior (rationale: as the system is going to be reused with PDFs of potentially different structure. source: stakeholder X)
 - **UC5** The system must be available for non-human users.
-- **UC5.1** The system should provide an API to request data (structure?).
+  - **UC5.1** The system should provide an API to request data (structure?).
 
 - **UF2.1** The system should extract objects and their information from vectorized images (SVG).
 - **UF2.2** The system can extract objects and their information from rasterized images (JPG).
