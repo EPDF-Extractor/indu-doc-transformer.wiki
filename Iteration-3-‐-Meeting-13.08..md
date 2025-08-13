@@ -4,3 +4,4 @@
 - Device tag list
 - Refine the Object extractor
 - We need a pageType indicator 
+- Prepending footers if it wasn't overridden 
