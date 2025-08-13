@@ -1,0 +1,6 @@
+- Provide a main script with the configs needed, 
+- Read the connection list table and save it into the internal db repr
+- Wires parts list
+- Device tag list
+- Refine the Object extractor
+- We need a pageType indicator 
