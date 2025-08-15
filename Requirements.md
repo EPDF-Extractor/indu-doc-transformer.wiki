@@ -73,11 +73,14 @@ And eventually, all additional information discovered per object
   - **UF6.4** text preview
   - **UF6.5** visual foldable tree preview
 - **UF7** The system must use separators for level detection.
-	- **UF7.1** Separator must have type (e.g., plant, component). _(source: project task presentation, pg. 7)_
-	- **UF7.2** Separator must consist of one or combination of symbols. 
-	- **UF7.3** Separator must be unique.
-	- **UF7.4** Separator must correspond to a level with a priority.
-- **UF16** The system must allow setup of separators _(source: project task presentation, pg. 7)_
+	- **UF7.1** Separator must consist of one or combination of symbols. 
+	- **UF7.2** Separator must be unique.
+	- **UF7.3** Separator must correspond to a level with a priority.
+        - **UF7.4** The System must parse separators from object tags.
+- **UF17** The system must have levels.
+  - **UF17.1** level must have type (e.g., plant, component). _(source: project task presentation, pg. 7)_
+  - **UF17.2** level must have priority.
+- **UF16** The system must allow configuration of levels _(source: project task presentation, pg. 7)_
 - **UF8** The system should allow enhancement of object data:
   - **UF8.1** Add attributes to objects.
   - **UF8.2** Define relations between objects (? connections).
