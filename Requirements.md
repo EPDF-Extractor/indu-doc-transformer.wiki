@@ -4,8 +4,13 @@ These user requirements outline the core functionalities the system must provide
 
 ## Definitions
 
-**External Processor (EP)** - any external program, which uses the system.
+- **External Processor (EP)** - any external program, which uses the system.
 (source email 14.07, 5)
+- **Level** same as **Aspect** same as **device type**, has type, can be assigned with **Prefix**
+- **Prefix** same as **Separator** - + ++ - = == / : & 
+- **Tag** - ( **Prefix** [ **Name** ] )* - unique for an object - can be recomposed by **Level** priority
+- **Object** - has **Tag** and ID (guid format)
+- **Connection** - has **Object** tgt1 and **Object** tgt2. Can itself be an object
 
 The priority lies in data that supports identifying devices and their connectivity relevant for virtual commissioning
 
@@ -29,21 +34,22 @@ And eventually, all additional information discovered per object
   - **UF1.5** Produce output document
   - _(source email 14.07, 2)_
 
-- **UF2** The system must accept PDF documents as input (UF1.1) from EP.
+- **UF2** The system must accept PDF documents as input (UF1.1) for User.
   - _(source: project task presentation, pg. 4)_
-- **UF3** The system must extract all objects found in PDF for External Processor (comm. object list is similar to the "Betriebsmittelliste" = “Device tag list” structure in the PDF). 
+- **UF3** The system must extract all objects found in PDF for User (comm. object list is similar to the "Betriebsmittelliste" = “Device tag list” structure in the PDF). 
 	- _(source email 14.07, 2)_
-	- **UF3.1** The system must extract from structured data (tables) (source email 14.07, 5) – structured == tables????
-	- **UF3.2** The system must extract from unstructured data (any other object related information mentioned not in the tables) 
+	- **UF3.1** The system must extract from structured data (tables) (source email 14.07, 5)
+	- **UF3.2** The system must extract from unstructured data (any other place where object is referenced by tag)
 - **UF4** The system must extract following information for each object for External Processor:
-  - **UF4.1** Name (source: email 14.07, XML)
-  - **UF4.2** ID (source: email 14.07, XML) 
-  - **UF4.3** Prefix (== Separator (???)) (source: email 14.07, XML)
-  - **UF4.4** Device type (sensor, actuator) _(is there more?) (source: email 14.07, 5)_
-  - **UF4.5** Page references where the object was found
-  - **UF4.6** Other existing attributes:
-    - **UF4.6.1** Image references
-    - **UF4.6.2** Connections
+  - **UF4.1** Tag (source: email 14.07, XML)
+  - **UF4.2** Name (source: email 14.07, XML)
+  - **UF4.3** ID (source: email 14.07, XML) 
+  - **UF4.4** Prefix (source: email 14.07, XML)
+  - **UF4.5** Device type (sensor, actuator, ...) (source: email 14.07, 5)_
+  - **UF4.6** Page references where the object was found
+  - **UF4.7** Other existing attributes:
+    - **UF4.7.1** Image references
+    - **UF4.7.2** Connections
   - _(source: email 14.07, 5; XML; example PDF)_
 - **UF5** The system must extract following information for each connection for External Processor:
   - **UF5.1** Connection endpoints (From/To, “von/bis”):
@@ -60,27 +66,28 @@ And eventually, all additional information discovered per object
   - **UF5.8** Comment
   - _(focus on the "Kabelübersicht")_
   - _(source: email 14.07, 3)_
-- **UF6** Before export the system must provide a preview of extracted data for _(??? - if it is non-human?). (source email 14.07, 2)_
+- **UF6** Before export the system must provide a preview of extracted data for user_(source email 14.07, 2)_
   - **UF6.1** Preview must show the object hierarchy (similar to the "Betriebsmittelbaum" structure in the PDF)
   - **UF6.2** Page references where the objects were found
   - **UF6.3** All information discovered per object
-- **UF7** The system must allow configurable separators (e.g., &, =, +) for level detection.
-	- **UF7.1** Separators must have type (e.g., plant, component). _(??? Level == Separator - Define configurable types per level (e.g., plant, component)) (source: project task presentation, pg. 7)_
-	- **UF7.2** Separators must consist of one or combination of symbols.
-	- **UF7.3** Separators must be unique.
-	- **UF7.4** Separators must have a level.
-	- **UF7.5** Allow custom selection and ordering of levels in the export _(??)(source: project task presentation, pg. 7)_
-	- _The question is, is the hierarchy of separators kept from the initial PDF? Do I define a hierarchy of separators before parsing or before export? Type is linked to the separator or to the level or ?_
+- **UF7** The system must use separators for level detection.
+	- **UF7.1** Separator must have type (e.g., plant, component). _(source: project task presentation, pg. 7)_
+	- **UF7.2** Separator must consist of one or combination of symbols.
+	- **UF7.3** Separator must be unique.
+	- **UF7.4** Separator must correspond to a level with a prioruty.
+- **UF16** The system must allow setup of separators _(source: project task presentation, pg. 7)_
 - **UF8** The system should allow enhancement of object data:
-  - **UF8.1** Add custom attributes to objects.
-  - **UF8.2** Define relations between objects.
+  - **UF8.1** Add attributes to objects.
+  - **UF8.2** Define relations between objects (? connections).
 
 - **UF9** The system must generate export:
   - **UF9.1** JSON export.
   - **UF9.2** XML export.
-- **UF10** The system must have following export structure:
-	- **UF10.1** A tree of objects.
-	- **UF10.2** An object can have any number of attributes.
+- **UF10** The system should have following internal structure:
+	- **UF10.1** A list of objects.
+	- **UF10.2** A list of connection.
+	- **UF10.3** An object can have any number of attributes.
+	- **UF10.4** Levels setup.
 
 - **UC1** The system must store parsed data in a structured internal format.
 - **UC2** The system must have persistent parsed data storage (database).
@@ -89,8 +96,8 @@ And eventually, all additional information discovered per object
 - **UC5** The system must be available for non-human users.
   - **UC5.1** The system should provide an API to request data (structure?).
 
-- **UF2.1** The system should extract objects and their information from vectorized images (SVG).
-- **UF2.2** The system can extract objects and their information from rasterized images (JPG).
+- **UF14** The system should extract objects and their information from vectorized images (SVG).
+- **UF15** The system can extract objects and their information from rasterized images (JPG).
 
 // Refine these later
 - **UF11** The system should provide AutomationML export .
