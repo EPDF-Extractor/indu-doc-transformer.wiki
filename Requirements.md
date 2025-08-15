@@ -43,7 +43,7 @@ And eventually, all additional information discovered per object
 - **UF4** The system must extract following information for each object for External Processor:
   - **UF4.1** Tag (source: email 14.07, XML)
   - **UF4.2** Name (source: email 14.07, XML)
-  - **UF4.3** ID (source: email 14.07, XML) 
+  - **UF4.3** ID as guid (source: email 14.07, XML) 
   - **UF4.4** Prefix (source: email 14.07, XML)
   - **UF4.5** Device type (sensor, actuator, ...) (source: email 14.07, 5)_
   - **UF4.6** Page references where the object was found
@@ -70,11 +70,13 @@ And eventually, all additional information discovered per object
   - **UF6.1** Preview must show the object hierarchy (similar to the "Betriebsmittelbaum" structure in the PDF)
   - **UF6.2** Page references where the objects were found
   - **UF6.3** All information discovered per object
+  - **UF6.4** text preview
+  - **UF6.5** visual foldable tree preview
 - **UF7** The system must use separators for level detection.
 	- **UF7.1** Separator must have type (e.g., plant, component). _(source: project task presentation, pg. 7)_
-	- **UF7.2** Separator must consist of one or combination of symbols.
+	- **UF7.2** Separator must consist of one or combination of symbols. 
 	- **UF7.3** Separator must be unique.
-	- **UF7.4** Separator must correspond to a level with a prioruty.
+	- **UF7.4** Separator must correspond to a level with a priority.
 - **UF16** The system must allow setup of separators _(source: project task presentation, pg. 7)_
 - **UF8** The system should allow enhancement of object data:
   - **UF8.1** Add attributes to objects.
@@ -87,7 +89,7 @@ And eventually, all additional information discovered per object
 	- **UF10.1** A list of objects.
 	- **UF10.2** A list of connection.
 	- **UF10.3** An object can have any number of attributes.
-	- **UF10.4** Levels setup.
+	- **UF10.4** Levels configuration.
 
 - **UC1** The system must store parsed data in a structured internal format.
 - **UC2** The system must have persistent parsed data storage (database).
