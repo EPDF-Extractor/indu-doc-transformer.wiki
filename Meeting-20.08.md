@@ -16,11 +16,11 @@ How preview looks like? We have tons of objects, how to select them
 - ask why tables are different in german and english
 
 
-# Tasks (do not forget to 
+# Tasks (do not forget to create issues!!!!!)
 - Create a prototype on the main repo (move 
 - GUI: create gui according to mockup, create tree view, focus on core features (no search, editing)
 - fix architecture (connections) 
 - Document architecture
 - Create quality assurnce wiwki page + criterias
 - Create pipeline (unit tests)
-- 
+- Send email to customer =) with current output
