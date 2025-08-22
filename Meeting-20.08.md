@@ -17,11 +17,14 @@ How preview looks like? We have tons of objects, how to select them
 
 
 # Tasks (do not forget to create issues & branches for them!!!!!)
-- Create a prototype on the main repo (move 
+- * Create a prototype on the main repo (move 
 - GUI: create gui according to mockup, create tree view, focus on core features (no search, editing)
-- fix architecture (connections) 
-- Document architecture
-- Create quality assurnce wiwki page + criterias
+- * fix architecture (connections) 
+- * Document architecture
+- * Create quality assurnce wiwki page + criterias
 - Create pipeline (unit tests)
 - Send email to customer =) with current output of the extractor & parser
 - Address multilanguage tables issue
+
+
+Focus on 
