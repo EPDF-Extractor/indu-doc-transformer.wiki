@@ -24,4 +24,4 @@ Output file: out_file2.aml
 
 ### Example GUI
 
-![Example GUI](resources/gui2.png)
+![Example GUI](resources/gui.png)
