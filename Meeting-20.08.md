@@ -17,8 +17,7 @@ How preview looks like? We have tons of objects, how to select them
 - show, explain how it works and limitations
 - ask why tables are different in german and english
 
-
-# Tasks (do not forget to create issues & branches for them!!!!!)
+## Tasks for Ite 4 (do not forget to create issues & branches for them!!!!!)
 - * Create a prototype on the main repo (move 
 - GUI: create gui according to mockup, create tree view, focus on core features (no search, editing)
 - * fix architecture (connections) 
@@ -28,5 +27,25 @@ How preview looks like? We have tons of objects, how to select them
 - Send email to customer =) with current output of the extractor & parser
 - Address multilanguage tables issue
 
+## Meeting protocol
 
-Focus on 
+- Rename Object -> Xtarget to avoid confusion
+- How to treat empty entries in tables (those that are "too" empty) 
+  - once in the doc
+  - collect as XTarget
+  - no atttribute -> no connection!
+- Collect page number for each object.
+- Keep direction of a connection!
+- Typnummer - Ref to stuckliste
+  - QR code tables - ignore for now (collect as attributes, link by Typnummer )
+- Color as a connection property (?) Impl. dependent
+- Cable is also an object
+- Cable has X Wires - connections with different objects
+  - Separate concept!
+- Sample Project - is core template of a project - focus
+  - solve multilangage using header map as has same 
+- Cable Type table - as in german table with pictures (Also parse it) - has wires
+- OFLEX - 3 wired cable 
+- UI present as a tree
+- No german in the code!
+- Send output by email
