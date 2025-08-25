@@ -95,7 +95,7 @@ And eventually, all additional information discovered per object
 	- **UF10.2** A list of connection.
 	- **UF10.3** An object can have any number of attributes.
 	- **UF10.4** Levels configuration.
-- **UF11** The system must be capable of working with tables in different languages.
+- **UF12** The system must be capable of working with tables in different languages.
 
 - **UC1** The system must store parsed data in a structured internal format.
 - **UC2** The system must have persistent parsed data storage (database).
