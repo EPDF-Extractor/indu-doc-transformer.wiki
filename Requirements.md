@@ -9,8 +9,10 @@ These user requirements outline the core functionalities the system must provide
 - **Level** same as **Aspect** same as **device type**, has type, can be assigned with **Prefix**
 - **Prefix** same as **Separator** - + ++ - = == / : & 
 - **Tag** - ( **Prefix** [ **Name** ] )* - unique for an object - can be recomposed by **Level** priority
+  - **Prefix** [ **Name** ] = **Aspect**
 - **Object** - has **Tag** and ID (guid format)
-- **Connection** - has **Object** tgt1 and **Object** tgt2. Can itself be an object
+- **Connection** - has **Object** tgt1 and **Object** tgt2. Can itself be an object (?)
+- **Cable** is an **Object** has multiple **Wires**, which can go from diff src object to diff tgt object 
 
 The priority lies in data that supports identifying devices and their connectivity relevant for virtual commissioning
 
@@ -70,7 +72,7 @@ And eventually, all additional information discovered per object
   - **UF6.1** Preview must show the object hierarchy (similar to the "Betriebsmittelbaum" structure in the PDF)
   - **UF6.2** Page references where the objects were found
   - **UF6.3** All information discovered per object
-  - **UF6.4** text preview
+  - **UF6.4** tree text preview
   - **UF6.5** visual foldable tree preview
 - **UF7** The system must use separators for level detection.
 	- **UF7.1** Separator must consist of one or combination of symbols. 
@@ -93,6 +95,7 @@ And eventually, all additional information discovered per object
 	- **UF10.2** A list of connection.
 	- **UF10.3** An object can have any number of attributes.
 	- **UF10.4** Levels configuration.
+- **UF11** The system must be capable of working with tables in different languages.
 
 - **UC1** The system must store parsed data in a structured internal format.
 - **UC2** The system must have persistent parsed data storage (database).
