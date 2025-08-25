@@ -49,3 +49,4 @@ How preview looks like? We have tons of objects, how to select them
 - UI present as a tree
 - No german in the code!
 - Send output by email
+- Document can be an Image
