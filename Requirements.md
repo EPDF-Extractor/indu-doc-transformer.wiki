@@ -58,6 +58,7 @@ And eventually, all additional information discovered per object
     - **UF5.1.1** Target Designations (Object from, Object to)
     - **UF5.1.2** Connection points (pin from, pin to)
     - **UF5.1.3** Terminal Designation (Object this)
+    - **UF5.1.4** Direction
     - _(source: project task presentation, pg. 4)_
   - **UF5.2** Conductor(s)
   - **UF5.3** Cable name
