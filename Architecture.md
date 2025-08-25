@@ -116,15 +116,37 @@ Alt 3 | Hybrid Meta + Fixed Core. Allows meta-attributes while including key fea
 
 **Alt 3** is the best for our case, as it allows for flexibility of Alt 1, while keeping efficiency of Alt 2. May introduce some redundancy. Inclusion of Alt 1 flexibility allows handling evolving requirements on early stages.
 
+- pipe & filter + layers (?)
+
 ### Step 5: Instantiate Architectural Elements, Allocate
 Responsibilities, and Define Interfaces
 
+- refine system context:
+  - add common internal data storage
+  - add input processor
+  - add output builder
+- sketch internal data structure
+  - add objects from glossary to the data structure
+  - according to Hybrid Meta + Fixed Core approach, keep tags&aspects as separate concept.
+- sketch EPlan PDF parser plugin class diagram
+
 ### Step 6: Sketch views and record design Decisions
 
-Refined system Context:
+#### Refined system Context:
 <img width="851" height="881" alt="image" src="https://github.com/user-attachments/assets/0469919f-53c3-4587-959e-9b6a09189bf5" />
 
-XML:
+#### Internal Data Structure (Schema):
+<img width="1969" height="708" alt="image" src="https://github.com/user-attachments/assets/1a806da5-a530-404d-be90-c60482782453" />
+*redundant part in purple*
+
+#### Schema Instantiation Example:
+<img width="1422" height="1002" alt="image" src="https://github.com/user-attachments/assets/b7e95932-edae-45b4-b4e7-3d4d892cc02f" />
+
+#### Class diagram (purple - EPlan processing special):
+<img width="1613" height="833" alt="image" src="https://github.com/user-attachments/assets/532b7d0f-be87-462c-bfbb-135f4f3935ec" />
+
+
+#### Required XML structure:
 <img width="1172" height="563" alt="image" src="https://github.com/user-attachments/assets/20cc5cab-676a-406c-bd8e-4332d446d921" />
 
 ### Step 7: Perform analysis of current design and review
