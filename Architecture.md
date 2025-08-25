@@ -59,6 +59,7 @@ QA4 | Performance | The system must handle large and complex batches of inputs |
 QA5 | Security | The system must ensure data integrity, protect against malformed or malicious inputs | UC5, UF2
 QA6 | Testability | Extraction, parsing, and export functionalities must be verifiable through automated and unit tests, with reproducible results across different PDF structures | UF3–UF5, UF9, UC4
 QA7 | Usability | The system must provide intuitive previews (foldable hierarchy, tree text preview) and support multilingual documents for end users | UF6, UF11
+QA8 | Performance | The system must search specified information in UC3* fast | ???
 
 #### Constraints
 ID | Constraint | Description | Requirement Ref
@@ -70,19 +71,61 @@ CON3 | Data Persistence | Must store parsed data | UC2
 #### Architectural Concerns
 ID | Concern | Description | Requirement Ref
 -- | -- | -- | --
-CRN1 | Internal Data Representation | Model objects, connections versatile, to support variety of inputs and outputs. | UF10, UC1
-CRN2 | Data Persistence | Choice of persistent storage (e.g., database schema, serialization). | UC2
-CRN3 | Parsing Engine Extensibility | Ability to define/configure rules for different document structures. | UC4, UF16
-CRN4 | Hierarchical Modeling | Handling separators, levels, and priorities in object organization. | UF7, UF17
-CRN5 | Integration with External Systems | Supporting API access, JSON/XML/AutomationML exports. | UC5, UF9, UF11
-CRN6 | Preview Generation | Efficient rendering of hierarchical previews for large extracted datasets. | UF6
-CRN7 | Image Processing | Ability to extract from vectorized (SVG) and rasterized (JPG) images. | UF14, UF15
-CRN8 | Data Enhancement | Mechanism to enrich objects with attributes and relationships post-extraction. | UF8
-CRN9 | Language Handling | Extraction from tables in different languages. | UF11
-CRN10 | UI Flexibility | Supporting both traditional GUI (tree preview) and chat-like interaction. | UF6, UF13
+CRN1 | System structure | Establishing an overall initial system structure. | UF10, UC1
+CRN2 | Internal Data Representation | Model objects, connections versatile, to support variety of inputs and outputs. | UF10, UC1
+CRN3 | Data Persistence | Choice of persistent storage (e.g., database schema, serialization). | UC2
+CRN4 | Parsing Engine Extensibility | Ability to define/configure rules for different document structures. | UC4, UF16
+CRN5 | Hierarchical Modeling | Handling separators, levels, and priorities in object organization. | UF7, UF17
+CRN6 | Integration with External Systems | Supporting API access, JSON/XML/AutomationML exports. | UC5, UF9, UF11
+CRN7 | Preview Generation | Efficient rendering of hierarchical previews for large extracted datasets. | UF6
+CRN8 | Image Processing | Ability to extract from vectorized (SVG) and rasterized (JPG) images. | UF14, UF15
+CRN9 | Data Enhancement | Mechanism to enrich objects with attributes and relationships post-extraction. | UF8
+CRN10 | Language Handling | Extraction from tables in different languages. | UF11
+CRN11 | UI Flexibility | Supporting both traditional GUI (tree preview) and chat-like interaction. | UF6, UF13
+CRN12 | Flexibility | System must discover, process, and store all information discovered per object. | UF6.3
+
+### Step 2. Identification of drivers to address.
+
+Iteration goal: CRN1, CRN2, CRN4.
+
+System context:
+<img width="1032" height="344" alt="image" src="https://github.com/user-attachments/assets/d7e36b14-5c45-443c-b326-4153683271cf" />
+
+### Step 3 & 4.
+
+Elements to refine: The whole system, as this is a greenfield system.
+
+#### System structure (CRN1, CRN4)
+
+Decision | Description | Addresses | Pros | Cons
+-- | -- | -- | -- | --
+Alt 1 | Canonical data model. As our system must support different inputs of different structure and provide different outputs, internal representation which must be kept by CON3, system is going to be split into two separate concerns: parsing input and building output. They share underlying internal data structure. Further behavior can be specified by plugins. | QA2, QA3 | Clear separation of concerns (inputs vs outputs). Easy to extend.  | Complexity risk (too generic). Additional transformation steps may cost performance (QA4).
+Alt 2 | Format-specific data model. | | Parsers can be highly optimized per input format. Simplifies exporter logic. |  No single source of truth causes redundancy. Harder to ensure consistency across exports QA2 QA6 Modifiability suffers (QA3).
+Alt 3 | Microservice | | | Overkill as the system is used in a small scale
+Alt 4 | Rule-Driven transformation engine with rule setup | QA6, QA3 | Extreme flexibility. Runtime modifications | Rule learning. Performance risks. Complex.
+
+**Alt 1** matches best for required system setup as small but powerful tool. Addresses QA3, QA4, QA2 while keeping complexity normal for small team and limited time.
+
+#### Internal data structure (CRN2, CRN4)
+
+Decision | Description | Addresses | Pros | Cons
+-- | -- | -- | -- | --
+Alt 1 | Meta data structure, interpreted by plugins. As by CRN12 it is unclear what kind of data is required and which format it has - create general metastructure for any data, while allowing fast search for it | QA2, QA7, QA8, UC3 | Very flexible. Low coupling. Fast prototyping | Higher plugin complexity. "Blob storage" risks QA4, QA5, QA6. Suffers QA7 if too generic
+Alt 2 | Fixed canonical schema. Find all attributes and bake them in into the structure. | QA7, QA8 | Easier to test. More predictable. Validation possible at core level. | Risk of schema bloat (bunch of nullable props).
+Alt 3 | Hybrid Meta + Fixed Core. Allows meta-attributes while including key features as properties of schema. | QA2, QA7, QA8, UC3, QA4, QA5, QA6 | Predictable usability for core features. Extensible. Testable.  | Balancing core vs metadata scope may be problematic. Partial redundancy
+
+**Alt 3** is the best for our case, as it allows for flexibility of Alt 1, while keeping efficiency of Alt 2. May introduce some redundancy. Inclusion of Alt 1 flexibility allows handling evolving requirements on early stages.
+
+### Step 5: Instantiate Architectural Elements, Allocate
+Responsibilities, and Define Interfaces
+
+### Step 6: Sketch views and record design Decisions
+
+Refined system Context:
+<img width="851" height="881" alt="image" src="https://github.com/user-attachments/assets/0469919f-53c3-4587-959e-9b6a09189bf5" />
 
 XML:
 <img width="1172" height="563" alt="image" src="https://github.com/user-attachments/assets/20cc5cab-676a-406c-bd8e-4332d446d921" />
 
-System Context:
-<img width="851" height="881" alt="image" src="https://github.com/user-attachments/assets/0469919f-53c3-4587-959e-9b6a09189bf5" />
+### Step 7: Perform analysis of current design and review
+iteration goal and achievement of design purpose
