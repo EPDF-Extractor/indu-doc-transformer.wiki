@@ -6,6 +6,8 @@ Architecture derivation is going to happen based on ADD3.0.
 
 ### Step 1. Review Inputs.
 
+#### Use Cases
+
 ID | Description | User Requirement Ref | Priority
 -- | -- | -- | --
 UC1.1 | User can add a PDF document for processing | UF1.1, UF2 |  
@@ -33,6 +35,9 @@ UC5.1 | User can add attributes to Objects | UF4.\*, UF8, UF8.1 |
 UC5.2 | User can edit attributes of Objects | UF4.\*, UF8, ??? |  
 UC6.1 | User can define relations between Objects | UF5.\*, UF8, UF8.1 |  
 UC7 | External system can perform UC1.1-1.4, UC1.7-1.9 via API |   |  
+
+#### Quality Attribute Scenarios
+
 
 
 XML:
