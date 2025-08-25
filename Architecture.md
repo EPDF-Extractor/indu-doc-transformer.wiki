@@ -151,3 +151,6 @@ Responsibilities, and Define Interfaces
 
 ### Step 7: Perform analysis of current design and review
 iteration goal and achievement of design purpose
+
+#### Partially addressed: 
+UC1.1, UC1.4, UC2.3, UC2.4, UC3.*, UC4, UC5*, QA2-8, CON3, CRN1, CRN2, CRN4, CRN12
