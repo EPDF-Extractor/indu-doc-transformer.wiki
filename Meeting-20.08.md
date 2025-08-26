@@ -57,3 +57,4 @@ How preview looks like? We have tons of objects, how to select them
 - Also just empty '=' sign in terminal diagram.
 - Terminal diargam wtf is going on there?
 - We really need info how connections are working!
+- PLC diagram? PLC connection point?
