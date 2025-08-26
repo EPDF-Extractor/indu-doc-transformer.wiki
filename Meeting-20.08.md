@@ -50,3 +50,10 @@ How preview looks like? We have tons of objects, how to select them
 - No german in the code!
 - Send output by email
 - Document can be an Image
+
+## questions:
+- Wires parts list table (in sample) has routing track. What does that mean?
+- Connection list has connection called '*'
+- Also just empty '=' sign in terminal diagram.
+- Terminal diargam wtf is going on there?
+- We really need info how connections are working!
