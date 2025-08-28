@@ -69,6 +69,10 @@ And eventually, all additional information discovered per object
   - **UF5.8** Comment
   - _(focus on the "Kabelübersicht")_
   - _(source: email 14.07, 3)_
+- **UF18** The system must allow search for following extracted information
+  - **UF18.1** Tag
+  - **UF18.2** attribute name
+  - **UF18.2** attribute value
 - **UF6** Before export the system must provide a preview of extracted data for user_(source email 14.07, 2)_
   - **UF6.1** Preview must show the object hierarchy (similar to the "Betriebsmittelbaum" structure in the PDF)
   - **UF6.2** Page references where the objects were found
