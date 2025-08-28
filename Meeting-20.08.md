@@ -62,3 +62,4 @@ How preview looks like? We have tons of objects, how to select them
 
 ## Discussed modifications of internal data structure and class diagramm
 
+Problem page 170 - text overlap
