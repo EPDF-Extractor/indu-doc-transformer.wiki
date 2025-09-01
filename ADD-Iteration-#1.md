@@ -8,7 +8,7 @@
 Iteration goal: CRN1, CRN2, CRN4.
 
 System context:
-<img width="1032" height="344" alt="image" src="https://github.com/user-attachments/assets/d7e36b14-5c45-443c-b326-4153683271cf" />
+<img width="1032" alt="image" src="https://github.com/user-attachments/assets/d7e36b14-5c45-443c-b326-4153683271cf" />
 
 ### Step 3 & 4.
 
@@ -52,21 +52,21 @@ Responsibilities, and Define Interfaces
 ### Step 6: Sketch views and record design Decisions
 
 #### Refined system Context:
-<img width="851" height="881" alt="image" src="https://github.com/user-attachments/assets/0469919f-53c3-4587-959e-9b6a09189bf5" />
+<img width="851" alt="image" src="https://github.com/user-attachments/assets/0469919f-53c3-4587-959e-9b6a09189bf5" />
 
 #### Internal Data Structure (Schema):
-<img width="1969" height="708" alt="image" src="https://github.com/user-attachments/assets/1a806da5-a530-404d-be90-c60482782453" />
+<img width="1969" alt="image" src="https://github.com/user-attachments/assets/1a806da5-a530-404d-be90-c60482782453" />
 *redundant part in purple*
 
 #### Schema Instantiation Example:
-<img width="1422" height="1002" alt="image" src="https://github.com/user-attachments/assets/b7e95932-edae-45b4-b4e7-3d4d892cc02f" />
+<img width="1422" alt="image" src="https://github.com/user-attachments/assets/b7e95932-edae-45b4-b4e7-3d4d892cc02f" />
 
 #### Class diagram (purple - EPlan processing special):
-<img width="1613" height="833" alt="image" src="https://github.com/user-attachments/assets/532b7d0f-be87-462c-bfbb-135f4f3935ec" />
+<img width="1613" alt="image" src="https://github.com/user-attachments/assets/532b7d0f-be87-462c-bfbb-135f4f3935ec" />
 
 
 #### Required XML structure:
-<img width="1172" height="563" alt="image" src="https://github.com/user-attachments/assets/20cc5cab-676a-406c-bd8e-4332d446d921" />
+<img width="1172" alt="image" src="https://github.com/user-attachments/assets/20cc5cab-676a-406c-bd8e-4332d446d921" />
 
 ### Step 7: Perform analysis of current design and review
 iteration goal and achievement of design purpose
