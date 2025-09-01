@@ -12,7 +12,7 @@ System context:
 
 ### Step 3 & 4.
 
-Elements to refine: The whole system, as this is a greenfield system.
+Elements to refine: Top level system architecture, internal data structure.
 
 #### System structure (CRN1, CRN4)
 
