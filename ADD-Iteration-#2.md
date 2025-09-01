@@ -16,7 +16,7 @@ Elements to refine: The whole system, as this is a greenfield system.
 #### System structure (CRN1, CRN4)
 
 The system workflow was defined like this:
-<img width="2396" height="413" alt="image" src="https://github.com/user-attachments/assets/061efa52-c6e5-47ed-b7b2-36d02ff76762" />
+<img width="2396" alt="image" src="https://github.com/user-attachments/assets/061efa52-c6e5-47ed-b7b2-36d02ff76762" />
 
 This is a pipeline, thus, pipe&filter architecture seems like an obvious candidate, and was considered first.
 However, according to QA2, QA3, high extentionability required, CRN3 requires system to have internal representation, CRN12 requires ability to store information of yet unknown format. This all leads to following:
@@ -40,11 +40,11 @@ Responsibilities, and Define Interfaces
 
 #### Layered architecture
 
-<img width="900" height="425" alt="image" src="https://github.com/user-attachments/assets/2f16e342-985f-4674-9d85-aa3f45de6196" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/2f16e342-985f-4674-9d85-aa3f45de6196" />
 
 #### Dataflow from top to bottom layer for extraction plugin
 
-<img width="1772" height="625" alt="image" src="https://github.com/user-attachments/assets/a6ecec76-544c-4c78-a03f-183fe0e74952" />
+<img width="1772" alt="image" src="https://github.com/user-attachments/assets/a6ecec76-544c-4c78-a03f-183fe0e74952" />
 
 
 ### Step 7: Perform analysis of current design and review
