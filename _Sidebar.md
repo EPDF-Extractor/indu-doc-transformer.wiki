@@ -1,15 +1,21 @@
-# [Home](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki)
-# [Requirements](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Requirements)
-> ## [User Workflow](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/User-Workflow)
-# [Architecture](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Architecture)
-> ## [ADD Iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
-> ## [ADD Iteration #2](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%232)
-# [Team Meeting Protocols](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Team-Meeting-Protocols)
-> ## [Meeting 3/7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Iteration-1-%E2%80%90-Meeting-03.07)
-> ## [Meeting 8/7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Iteration-1&2-%E2%80%90-Meeting-08.07.)
-> ## [Meeting 5/8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Iteration-3-%E2%80%90-Meeting-05.07.)
-> ## [Meeting 13/8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Iteration-3-%E2%80%90-Meeting-13.08.)
-> ## [Meeting 20/8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Meeting-20.08)
-> ## [Meeting 26/8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Meeting-26.08)
-# [Team Roles](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Team-Roles)
+# 🏠 [Home](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki)
 
+---
+
+## 📋 [Requirements](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Requirements)
+* ### [User Workflow](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/User-Workflow)
+  * [Command-line Interface](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/CLI)
+
+## 🏗️ [Architecture](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Architecture)
+* ### [ADD Iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
+* ### [ADD Iteration #2](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%232)
+
+## 👥 [Team Roles](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Team-Roles)
+
+## 📝 [Team Meeting Protocols](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Team-Meeting-Protocols)
+* ### [Meeting 3/7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Iteration-1-%E2%80%90-Meeting-03.07)
+* ### [Meeting 8/7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Iteration-1&2-%E2%80%90-Meeting-08.07.)
+* ### [Meeting 5/8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Iteration-3-%E2%80%90-Meeting-05.07.)
+* ### [Meeting 13/8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Iteration-3-%E2%80%90-Meeting-13.08.)
+* ### [Meeting 20/8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Meeting-20.08)
+* ### [Meeting 26/8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Meeting-26.08)
