@@ -7,11 +7,9 @@ We mainly provide 2 interfaces, one as a Command-line interface (CLI) and the ot
 simplest usage possible
 
 ```bash
->>> python .\extractor.py file1.pdf file2.pdf
+>>> python .\cli.py file1.pdf -c config.json
 Processing file1.pdf: 100%|███████████████████████████████████████████████████████████|
 Output file: out_file1.aml
-Processing file2.pdf: 100%|██████████████████████████████████████████████████████████| 
-Output file: out_file2.aml
 ```
 
 ## Graphical User Interface
