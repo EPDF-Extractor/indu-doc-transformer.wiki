@@ -44,7 +44,7 @@ Responsibilities, and Define Interfaces
 
 #### Dataflow from top to bottom layer for extraction plugin
 
-<img width="1772" height="825" alt="image" src="https://github.com/user-attachments/assets/a6ecec76-544c-4c78-a03f-183fe0e74952" />
+<img width="1772" height="625" alt="image" src="https://github.com/user-attachments/assets/a6ecec76-544c-4c78-a03f-183fe0e74952" />
 
 
 ### Step 7: Perform analysis of current design and review
