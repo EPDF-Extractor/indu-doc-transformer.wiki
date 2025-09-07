@@ -111,6 +111,7 @@ And eventually, all additional information discovered per object
 
 - **UF14** The system should extract objects and their information from vectorized images (SVG).
 - **UF15** The system can extract objects and their information from rasterized images (JPG).
+- **UF19** The system must provide User-friendly interfaces, both as a CLI and a GUI.
 
 // Refine these later
 - **UF11** The system should provide AutomationML export .
