@@ -25,3 +25,12 @@ Tasks
 - make page processor multithreaddd (god is a single point of access)
 - make aml export
 - 
+
+
+AML questions:
+- line 134 has prefix - but written as . - -MA11.BG10
+- RefSemantic what is CorrespondingAttributePath
+- Line 157 IE with name which has not prefixes - what is that
+- Line 182 IE Function& - what is that - 
+- ConnPoint& IE is inside Function& - why 
+- line 358 how to understand Connection&
