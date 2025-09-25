@@ -34,3 +34,6 @@ AML questions:
 - Line 182 IE Function& - what is that - 
 - ConnPoint& IE is inside Function& - why 
 - line 358 how to understand Connection&
+- ConnectionPoint Name - how to get?
+- ConnectionPoint ID - what it is?
+- IDK what are two elements called Function wrapping ConnectionPoint and Connection
