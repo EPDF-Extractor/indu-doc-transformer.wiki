@@ -15,6 +15,7 @@ Other
 - RoutingTrack - for now just an attribute
 - Mark a problem on page X if could not extract
 - popup after extraction + warning signs
+- where attributes go
 
 Meeting times:
 - 30.09 1PM
