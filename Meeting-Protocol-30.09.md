@@ -29,4 +29,5 @@
 - Architecture rework
 - UI changes (?)
 - Prepare questions + presentation
+- Advance project documentation
 
