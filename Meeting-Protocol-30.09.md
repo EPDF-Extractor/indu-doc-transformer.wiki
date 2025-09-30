@@ -23,3 +23,10 @@
 - Understand how projekt finalization will happen 
 - Possible meeting with AML side - prepare short presentation of our doings and discoveries
 
+# Tasks:
+- Error tracing
+- Object tracing
+- Architecture rework
+- UI changes (?)
+- Prepare questions + presentation
+
