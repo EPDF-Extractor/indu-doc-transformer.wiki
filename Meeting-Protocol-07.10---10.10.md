@@ -1,11 +1,11 @@
 # Meeting Agenda
 - 07.10 1 - 2 PM
-## Topic 0 - Information about Iteration pace
+#### Topic 0 - Information about Iteration pace
 - Introduction
 - Short outline of things done
-## Topic 1 - UI Error Handling
-## Topic 2 - AML fixes + questions
-## Topic 3 - Open Discussion
+#### Topic 1 - UI Error Handling
+#### Topic 2 - AML fixes + questions
+#### Topic 3 - Open Discussion
 
 # Discussion
 - 
@@ -18,15 +18,15 @@
 
 # Meeting Agenda
 - 10.10 1 - 2 PM
-## Topic 0 - Organization Stuff
+#### Topic 0 - Organization Stuff
 - The deadline is 31. October
 - No changes afterwards, Only minor changes in documentations.
 - Expected Date for the presentations: 26. November, might change later
-## Topic 1 - New Search Functionalty 
+#### Topic 1 - New Search Functionalty 
 - New Query Language 
-## Topic 2 - PLC diagram and Structure Id overview extraction
-## Topic 3 - Aspects as individual units
-## Topic 4 - Open Discussion
+#### Topic 2 - PLC diagram and Structure Id overview extraction
+#### Topic 3 - Aspects as individual units
+#### Topic 4 - Open Discussion
 
 # Discussion
 
