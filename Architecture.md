@@ -6,7 +6,7 @@ Architecture design is based on ADD3.0.
 - **Level** - Bounds **Prefix** to type and priority. Priority can be reassigned.
 - **Name** - a string of letters. Can contain spaces.
 - **Aspect** = **Prefix** [ **Name** ]. Defines a single aspect of an object. Can be shared by multiple objects. 
-- **Tag** = **Aspect** * - unique for an object - composed by **Prefix** priority bound by **Level**s.
+- **Tag** = ordered list of aspects - unique for an object - composed by **Prefix** priority bound by **Level**s.
 - **XTarget** - all that has **Tag** and ID (guid format). In User Requirements referenced as **Object**. Renamed because of Object is too general and can be confused.
 - **Attribute** - any property of **XTarget**. Contains name and value.
 - **AttributeGroup** - Groups attributes. Default group is "attribute"
