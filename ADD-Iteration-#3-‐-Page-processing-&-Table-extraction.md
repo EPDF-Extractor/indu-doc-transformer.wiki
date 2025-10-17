@@ -52,6 +52,7 @@ However, because Cable Overview provides only information about connecton withou
        - to solve this, header row offset must be given, while filtering all empty false-positive rows
      - even same table types can have arbitrary num of columns
        - to solve, key columns with roles must be given 
+     - page columns generally are attribute names (but require internatianalization)
     - each page has a type, which generally can be read in a page header.
 4. Other tables are simple and just provide more information.
 
@@ -66,7 +67,7 @@ This pipeline is default structure of a EPLAN PDF extraction, while inputs and o
 - allows any potential user to create their own plugins for page processing, providing default interface and dynamic settings
 
 #### Positive sides:
-- Addresses: CRN4, UC2.3, UC2.4, UC2.5, QA2, QA1, QA3 and covers raised concerns in the prev section + requirement UF12	
+- Addresses: CRN10, CRN4, UC2.3, UC2.4, UC2.5, QA2, QA1, QA3 and covers raised concerns in the prev section
 
 #### Negatives:
 - These settings has to be filled in - this is tedious - helper tool should be developed
@@ -83,6 +84,22 @@ This pipeline is default structure of a EPLAN PDF extraction, while inputs and o
 
 - **manual table extraction**
   - hey, that is what we try to avoid here!
+
+### Step 7: Perform analysis of current design and review
+
+Main conclusions:
+- separate tool to do page setup required
+- a single extraction algorithm is required
+
+Addressed: 
+- UC2.3, UC2.4 - attribute names are taken from table columns, values from the table itself. empty are skipped
+- UC2.5 - location information is fetched during extraction step and stored in per row precision. Other meta-columns can be attached later
+- QA1, QA5 - faults are detected on every stage of the pipeline, and are attached to the PDF page
+- QA3 - allowed through the tool, plugin, and page setup
+- CRN2 - mapped modelled in a prev iteration concepts to discovered per pdf
+- CRN4 - yes, through the tool, plugin, and page setup 
+- CRN10 - names of attributes can be changed to any other (including other langs) using page setup. Page detection relies un confirmed user input page name string search
+- CRN12 - this approach squeezes maximum out of the tables 
 
 
 
