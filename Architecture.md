@@ -12,7 +12,8 @@ Architecture design is based on ADD3.0.
 - **AttributeGroup** - Groups attributes. Default group is "attribute"
 - **Document** - any input (PDF, JPG, ...) from which parsing is done. 
 - **DocumentGroup** - list of **Document** which share common **Level** rules and **XTarget**s
-- **Connection** - links two **XTarget**. Has direction
+- **Connection** - links two **XTarget**. Has direction. Can go through **XTarget** - cable
+- **Link** - links two **Connection points**/**Pins**. Belongs to **Connection**. Has direction
 - **Cable** is an **Object** has multiple **Wires**, which can go from diff src object to diff tgt object 
 
 ## Inputs
