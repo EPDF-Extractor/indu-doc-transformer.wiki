@@ -10,9 +10,10 @@ These user requirements outline the core functionalities the system must provide
 - **Prefix** same as **Separator** - + ++ - = == / : & 
 - **Tag** - ( **Prefix** [ **Name** ] )* - unique for an object - can be recomposed by **Level** priority
   - **Prefix** [ **Name** ] = **Aspect**
-- **Object** - also **XTarget** (object is too confusing) has **Tag** and ID (guid format)
-- **Connection** - has **Object** tgt1 and **Object** tgt2. Can itself be an object (?)
-- **Cable** is an **Object** has multiple **Wires**, which can go from diff src object to diff tgt object 
+- **Object** - also **XTarget** (object is too confusing) has **Tag** and ID (guid format). Can have attributes
+- **Connection** - has **Object** tgt1 and **Object** tgt2. Can go through **Cable** Can have attributes
+- **Cable** is an **Object** has multiple **Wires**, which can go from src object to tgt object. Can have attributes
+- **Wire** or **Link** - connection between two **connection points**. Can have attributes
 - **Connection Point** same as **Pin** - objects are not connected directly but through connection points at src and dst
 
 The priority lies in data that supports identifying devices and their connectivity relevant for virtual commissioning
