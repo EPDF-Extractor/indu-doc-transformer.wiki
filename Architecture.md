@@ -132,7 +132,7 @@ CRN7 | | | |
 CRN8 | | | |
 CRN9 | | | |
 CRN10 | | | |
-CRN11 | | | | At [iteration #2](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%232)
+| | CRN11 | | | At [iteration #2](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%232)
 | | CRN12 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
 
 
