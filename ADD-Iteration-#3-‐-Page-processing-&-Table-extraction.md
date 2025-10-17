@@ -42,3 +42,17 @@ However, because Cable Overview provides only information about connecton withou
    - One table can have default structure with N rows and M columns, but other can consist of multiple tables 
    - this requires comprehensive and flexible mechanism to extract tables from pages
    - after using autodetection prototype for a while, it was clear that it is too inacurate
+     - table extraction relies on texts and lines positions - extremely vulnerable
+   - It was detected that page extraction depends on (not full list(!) as some tables are very elaborate)
+     - page can have several tables
+     - to increase chance of correct extraction, ROI (region of interect) for extractor has to be provided. ROI can vary from pdf to pdf
+     - even after using ROI, extractor can catch some non-related lines or text as a row/column
+       - to solve this, header row offset must be given, while filtering all empty false-positive rows
+     - even same table types can have arbitrary num of columns
+       - to solve, key columns with roles must be given 
+    - each page has a type, which generally can be read in a page header.
+
+Overall, extraction will be structured as a pipeline:
+<img width="1988" alt="image" src="https://github.com/user-attachments/assets/70d321e9-70d5-420f-9aaf-90ff753a3980" />
+
+This pipeline is default structure of a EPLAN PDF extraction, while inputs and outputs are interface of an extraction plugin
