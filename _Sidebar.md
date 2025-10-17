@@ -9,6 +9,7 @@
 ## 🏗️ [Architecture](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Architecture)
 * ### [ADD Iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
 * ### [ADD Iteration #2](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%232)
+* ### [ADD Iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-%E2%80%90-Page-processing-&-Table-extraction)
 
 ## 👥 [Team Roles](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Team-Roles)
 
