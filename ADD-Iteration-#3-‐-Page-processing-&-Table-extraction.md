@@ -1,1 +1,42 @@
-Blah
+### Step 1. Review Inputs.
+
+[see here for full list](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Architecture/_edit#inputs)
+
+### Step 2. Identification of drivers to address.
+
+Iteration goal: Focusing on PDF extraction module/plugin architecture.
+
+UC2.3, UC2.4, UC2.5, QA1, QA3, QA5, CRN2, CRN4, CRN10, CRN12
+
+### Step 3 & 4.
+
+Elements to refine: PDF extraction and table processing, as it might change surface level perception of internal structure.
+
+#### Discovered table structure (UC2.3, UC2.4, CRN4)
+
+After doing thorough pdf examination, following tables and their structure were found.
+
+<img width="2189" alt="image" src="https://github.com/user-attachments/assets/a0a51c44-217e-4c2a-b777-c149bc60c334" />
+
+#### Legend:
+
+- Rectangle - represents XTarget
+- Big letter - **Tag** - e.g. **A**
+- Small letter - **Pin** - e.g. **a**
+- Link - e.g. -->--
+
+#### Conclusions:
+
+1. Tables contain duplicated information - need a way to detect that and concat attributes
+2. All tables can be represented with few concepts and relations between them:
+   - Object (modelled as XTarget) - has Tag - has in/out going links using in/out pins - has attributes
+   - Strip (modelled as XTarget) - has Tag - has in/out going links using in/out pins - has attributes
+   - Cable (modelled as XTarget) - has Tag - has no pins, has *through* going links using wires (defined by color/conductor) - has attributes
+   - Wire (modelled as Connection) - has NO tag - directional - goes from xtarget:pin to xtarget:pin (sometimes through xtarget:pin), can loopback - has attributes
+   - Connection point (modelled as Pin) - has tag (is a part of a XTarget tag but behaves not as a tag - is not unique, can be just number)
+   
+However, because Cable Overview provides only information about connecton without giving any links (which might be founded later), another concept has to be introduced:
+   - Connection (*Wire* rename to *Link*) - represents connection between two XTargets. Can have multiple links. Can have attributes. Basically is "virtual" cable - on the pgysical layer it is a cable.
+
+3. PDF table/page format is extremely inconsistent even within one single pdf. 
+   - One table can have default structure with N rows and M columns, but other can consist of multiple tables 
