@@ -25,7 +25,9 @@ After doing thorough pdf examination, following tables and their structure were 
 - Small letter - **Pin** - e.g. **a**
 - Link - e.g. -->--
 
-#### Conclusions:
+### Step 5&6: Instantiate Architectural Elements, Allocate Responsibilities, and Define Interfaces; Sketch views and record design Decisions
+
+#### Conclusions
 
 1. Tables contain duplicated information - need a way to detect that and concat attributes
 2. All tables can be represented with few concepts and relations between them:
@@ -57,3 +59,34 @@ Overall, extraction will be structured as a pipeline:
 <img width="1988" alt="image" src="https://github.com/user-attachments/assets/70d321e9-70d5-420f-9aaf-90ff753a3980" />
 
 This pipeline is default structure of a EPLAN PDF extraction, while inputs and outputs are interface of an extraction plugin
+
+### Selected approach:
+
+**Manual page processing setup according to specific format**
+- allows any potential user to create their own plugins for page processing, providing default interface and dynamic settings
+
+#### Positive sides:
+- Addresses: CRN4, UC2.3, UC2.4, UC2.5, QA2, QA1, QA3 and covers raised concerns in the prev section + requirement UF12	
+
+#### Negatives:
+- These settings has to be filled in - this is tedious - helper tool should be developed
+- still might not cover all variety of tables
+
+#### Considered alternatives:
+
+- **full autodetection** 
+  - fails at CRN4 - extremely vulnerable to any little change
+  - can be extremely complicated to develop to cover all edge cases of complex tables
+
+- **separate handler per table**
+  - very rigid, requires low-level code rewriting to add any new table
+
+- **manual table extraction**
+  - hey, that is what we try to avoid here!
+
+
+
+
+
+
+
