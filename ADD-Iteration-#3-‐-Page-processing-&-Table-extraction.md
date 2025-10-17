@@ -51,6 +51,7 @@ However, because Cable Overview provides only information about connecton withou
      - even same table types can have arbitrary num of columns
        - to solve, key columns with roles must be given 
     - each page has a type, which generally can be read in a page header.
+4. Other tables are simple and just provide more information.
 
 Overall, extraction will be structured as a pipeline:
 <img width="1988" alt="image" src="https://github.com/user-attachments/assets/70d321e9-70d5-420f-9aaf-90ff753a3980" />
