@@ -40,3 +40,5 @@ However, because Cable Overview provides only information about connecton withou
 
 3. PDF table/page format is extremely inconsistent even within one single pdf. 
    - One table can have default structure with N rows and M columns, but other can consist of multiple tables 
+   - this requires comprehensive and flexible mechanism to extract tables from pages
+   - after using autodetection prototype for a while, it was clear that it is too inacurate
