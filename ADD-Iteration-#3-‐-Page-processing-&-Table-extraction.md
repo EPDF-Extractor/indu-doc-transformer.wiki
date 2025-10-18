@@ -72,6 +72,7 @@ This pipeline is default structure of a EPLAN PDF extraction, while inputs and o
 #### Negatives:
 - These settings has to be filled in - this is tedious - helper tool should be developed
 - still might not cover all variety of tables
+- slower than individual processing
 
 #### Considered alternatives:
 
