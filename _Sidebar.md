@@ -14,7 +14,9 @@
 ## 👥 [Team Roles](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Team-Roles)
 ## 🌻 [Quality Plan](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Quality-Plan)
 
-## 🔍 [Search Query Language User Guide](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Search-Query-Language)
+## 🔍 User Guides
+* ### [Search Query Language User Guide](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Search-Query-Language)
+* ### [How to set up a page?](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/How-to-setup-a-page%3F)
 
 ## 📝 [Team Meeting Protocols (Weekly)](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Team-Meeting-Protocols)
 * ### [Meeting 3/7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Iteration-1-%E2%80%90-Meeting-03.07)
