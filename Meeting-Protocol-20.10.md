@@ -14,3 +14,4 @@ How to add a table (current version)
 - document db representation plugin and how to use it
 - prepare meeting with EPlan experts
 - attributes are only inside ECAD tree => make AML pluigin extensable
+- page setup wizard documentation
