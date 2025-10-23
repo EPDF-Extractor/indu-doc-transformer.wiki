@@ -21,6 +21,7 @@ Each critical feature should be covered by the appropriate combination of tests 
 
 - Target at least 80% code coverage for the codebase.
 - Target at least 90% coverage for critical modules.
+  - Target is not 100% because __main__ functionality which is not used in the end product is not tested.
 - Generate and review coverage reports on each pull request.
 - Use coverage results to guide additional tests for untested critical paths.
 
