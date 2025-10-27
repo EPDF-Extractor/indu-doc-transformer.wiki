@@ -11,6 +11,7 @@
 * ### [ADD Iteration #1 - top level architecture & internal data structure](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
 * ### [ADD Iteration #2 - refining architecture](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%232)
 * ### [ADD Iteration #3 - page processing](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-%E2%80%90-Page-processing-&-Table-extraction)
+* ### [ADD Iteration #4 - UI design](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%234-‐-UI-design)
 * ### [ADD Iteration #5 - building AML](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-%E2%80%90-building-AML)
 
 ## 🔍 User Guides
