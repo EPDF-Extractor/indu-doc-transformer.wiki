@@ -51,20 +51,21 @@ UC7 | External system can perform UC1.1-1.4, UC1.7-1.9 via API |   |
 #### Quality Attribute Scenarios
 ID | Quality Attribute | Description | Requirement Ref 
 -- | -- | -- | --
-QA1 | Availability | The system must detect faults during extraction process. | UF1
+QA1 | Availability | The system must detect faults during extraction process. | UF1, UF21
 QA2 | Interoperability | The system must support multiple input (PDF, SVG, JPG) and output formats (JSON, XML, AutomationML) | UF2, UF9, UF11, UF14, UF15, UC5
 QA3 | Modifiability | The system must allow easy extension of parsing rules, level configuration, separators, and object attributes without deep architectural changes | UF7, UF8, UF16, UC4
 QA4 | Performance | The system must handle large and complex batches of inputs | UF1–UF5, UF6
 QA5 | Security | The system must ensure data integrity, protect against malformed or malicious inputs | UC5, UF2
 QA6 | Testability | Extraction, parsing, and export functionalities must be verifiable through automated and unit tests, with reproducible results across different PDF structures | UF3–UF5, UF9, UC4
-QA7 | Usability | The system must provide intuitive previews (foldable hierarchy, tree text preview) and support multilingual documents for end users | UF6, UF11
+QA7 | Usability | The system must provide intuitive previews (foldable hierarchy) | UF6, UF19.1
 QA8 | Performance | The system must search specified information in UC3* fast | ???
+QA9 | Usability | The system must provide CLI interface | UF6, UF19.2
 
 #### Constraints
 ID | Constraint | Description | Requirement Ref
 -- | -- | -- | --
 CON1 | Licensing | Must be released under MIT License | UC3
-CON2 | AutomationML Compliance | Must provide AutomationML export | UF11
+CON2 | AutomationML Compliance | Must provide AutomationML export | UF11, UF20
 CON3 | Data Persistence | Must store parsed data | UC2
 
 #### Architectural Concerns
@@ -75,11 +76,11 @@ CRN2 | Internal Data Representation | Model objects, connections versatile, to s
 CRN3 | Data Persistence | Choice of persistent storage (e.g., database schema, serialization). | UC2
 CRN4 | Parsing Engine Extensibility | Ability to define/configure rules for different document structures. | UC4, UF16
 CRN5 | Hierarchical Modeling | Handling separators, levels, and priorities in object organization. | UF7, UF17
-CRN6 | Integration with External Systems | Supporting API access, JSON/XML/AutomationML exports. | UC5, UF9, UF11
+CRN6 | Integration with External Systems | CLI access, JSON/XML/AutomationML exports. | UC5, UF9, UF19.2
 CRN7 | Preview Generation | Efficient rendering of hierarchical previews for large extracted datasets. | UF6
 CRN8 | Image Processing | Ability to extract from vectorized (SVG) and rasterized (JPG) images. | UF14, UF15
 CRN9 | Data Enhancement | Mechanism to enrich objects with attributes and relationships post-extraction. | UF8
-CRN10 | Language Handling | Extraction from tables in different languages. | UF11
+CRN10 | Language Handling | Extraction from tables in different languages. | UF12
 CRN11 | UI Flexibility | Supporting both traditional GUI (tree preview) and chat-like interaction. | UF6, UF13
 CRN12 | Flexibility | System must discover, process, and store all information discovered per object. | UF6.3
 CRN13 | Data Persistence | Created objects must have guids which are persistent through PDF extractions. | UF20
