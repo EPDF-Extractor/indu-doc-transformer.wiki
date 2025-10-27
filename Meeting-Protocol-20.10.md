@@ -40,6 +40,7 @@ How to add a table (current version)
 - APC tree impossible - not enough info in the sample doc
 
 ## Decisions
+- Focus save to DB feature
 - do e2e tests
 - write documentation
 - test the tool against requirements list
