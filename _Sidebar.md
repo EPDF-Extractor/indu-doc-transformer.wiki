@@ -13,6 +13,7 @@
 * ### [ADD Iteration #3 - page processing](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-%E2%80%90-Page-processing-&-Table-extraction)
 * ### [ADD Iteration #4 - UI design](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%234-‐-UI-design)
 * ### [ADD Iteration #5 - building AML](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-%E2%80%90-building-AML)
+* ### [ADD Iteration #6 - search language design](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%236-‐-Search-language-design)
 
 ## 🔍 User Guides
 * ### [Search Query Language User Guide](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Search-Query-Language)
