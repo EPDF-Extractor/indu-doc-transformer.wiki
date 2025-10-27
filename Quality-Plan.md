@@ -37,8 +37,19 @@ Each critical feature should be covered by the appropriate combination of tests 
 - Builds and deployment pipelines are triggered on merges to the main branch to ensure stability.
 
 ## Defenition of Ready
+- user story from the meeting is well-documented into issue(s)
+- complexity has been estimated
+- required data models and interfaces are available
+- no blocking issues/dependencies are identified
 
 ## Defenition of Done
+= Code is merged into master branch
+- tests are written up to required coverage and pass
+- CodeQL checks pass
+- no unresolved issues remain
+- documentation is up to date
+- features are reviewed by the customer at the meeting
+
 
 ## Change management handling:
 see [Contributing Guidelines](https://github.com/EPDF-Extractor/indu-doc-transformer/blob/master/CONTRIBUTING.md)
