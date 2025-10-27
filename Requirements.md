@@ -178,7 +178,7 @@ Requirement | Implemented Fully (✅)/ Partially (🟡) / Not (❌)  | Additiona
 |UC4 | ✅ | [Implemented plugin mechanism](https://github.com/EPDF-Extractor/indu-doc-transformer/pull/109) |
 |UC5 | ✅ | [System is available using CLI](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/CLI) |
 |UC6 | ✅ | The system is indeed written in python |
-|UC7 | ✅ | Available [here](https://indudoc.dev/) |
+|UC7 | ✅ | Deployment is available [here](https://indudoc.dev/) |
 |UC8 | ✅ | The code is indeed written in English |
 |UF14, UF15 | 🟡 | [Was deprioritized](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Iteration-3-%E2%80%90-Meeting-05.07.). [Plugin mechanism was implemented to support extension](https://github.com/EPDF-Extractor/indu-doc-transformer/pull/109) |
 |UF19.* | ✅ | The system provides [CLI](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/CLI) and [GUI](https://indudoc.dev/) interfaces |
