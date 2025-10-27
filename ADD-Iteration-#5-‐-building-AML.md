@@ -37,7 +37,7 @@ As customization of behavior is required on such a level, abstractions were desi
 There are no good alternatives in case of such limited information.
 
 Class diagram.
-<img width="1015" alt="image" src="https://github.com/user-attachments/assets/0ff5b6ec-7fed-46fe-bd93-135a5e771fee" />
+<img width="1021" alt="image" src="https://github.com/user-attachments/assets/563462f5-65e4-464e-893d-edd9743b1b3e" />
 
 Abstractions are in the white color, specializations are in the purple color.
 
