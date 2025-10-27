@@ -30,8 +30,9 @@ And eventually, all additional information discovered per object
 
 ## Priority notation
 
-as discussed with the customer, certain requirements have higher priorities than other
-following notation is used:
+as discussed with the customer, certain requirements have higher priorities than other.
+
+Following notation is used:
 - **must** - functionality must appear in the final product. Out of all requirements, it must be done first. Out of equal priorities, one is selected when the iteration plan is discussed on the regular meetings
 - **should** - functionality is greatly desired, but it might not appear in the final product
 - **can** functionality is desired, but is planned as extension
