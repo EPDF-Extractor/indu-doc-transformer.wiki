@@ -28,6 +28,14 @@ The object hierarchy (similar to the "Betriebsmittelbaum" structure in the PDF)
 Page references where the objects were found
 And eventually, all additional information discovered per object
 
+## Priority notation
+
+as discussed with the customer, certain requirements have higher priorities than other
+following notation is used:
+- **must** - functionality must appear in the final product. Out of all requirements, it must be done first. Out of equal priorities, one is selected when the iteration plan is discussed on the regular meetings
+- **should** - functionality is greatly desired, but it might not appear in the final product
+- **can** functionality is desired, but is planned as extension
+
 ## User Requirements list
 
 - **UF1** The system must provide following workflow for External Processor:
@@ -164,7 +172,7 @@ Requirement | Implemented Fully (✅)/ Partially (🟡) / Not (❌)  | Additiona
 |UF6.4 | 🟡 | CLI? |
 |UF6.5 | ✅ | See picture 6 |
 |UF7.\*, UF17.\* | ✅ | Separators and levels are retrieved from config, their position refer to their priority |
-|UF16.*| ✅ | See picture 7. For CLI JSON settings file must be edited directly |
+|UF16.*| ✅ | See picture 7. For CLI [JSON settings file](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/CLI#configuration-file-format) must be edited directly |
 |UF16.*| ✅ | See picture 7 |
 |UF8.*| ❌ | [Was deprioritized in favor of APC tree](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Meeting-Protocol-07.10---10.10/_edit) |
 |UF9.*| 🟡 | [AML export was focused](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Meeting-Protocol-19.09). [Other exports can be added through plugin mechanism](https://github.com/EPDF-Extractor/indu-doc-transformer/pull/109) |
