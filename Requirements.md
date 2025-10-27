@@ -143,9 +143,68 @@ And eventually, all additional information discovered per object
 
 Requirement | Implemented Fully (✅)/ Partially (🟡) / Not (❌)  | Additional Info
 | -- | -- | -- |
+|UF1| ✅ | |
 |UF1.1| ✅ | See picture 1|
+|UF1.2| ✅ | See picture 1|
+|UF1.3| ✅ | See picture 1|
+|UF1.4| ❌ | [Was deprioritized in favor of APC tree](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Meeting-Protocol-07.10---10.10/_edit) |
+|UF1.5| ✅ | See picture 1|
+|UF2| ✅ | See picture 1|
+|UF3| ✅ | |
+|UF3.1| ✅ | The system detects specified tables and extracts all information from it|
+|UF3.2| ❌ | Too large effort was expected, deprioritized |
+|UF4.* | ✅ | See picture 2|
+|UF4.6 | ✅ | See picture 3|
+|UF5.* | ✅ | See picture 4|
+|UF18 | ✅ | See picture 5|
+|UF6 | ✅ |  |
+|UF6.1 | ✅ | See picture 6 |
+|UF6.2 | ✅ | See picture 3 |
+|UF6.3 | ✅ | See picture 2 |
+|UF6.4 | 🟡 | CLI? |
+|UF6.5 | ✅ | See picture 6 |
+|UF7.\*, UF17.\* | ✅ | Separators and levels are retrieved from config, their position refer to their priority |
+|UF16.*| ✅ | See picture 7. For CLI JSON settings file must be edited directly |
+|UF16.*| ✅ | See picture 7 |
+|UF8.*| ❌ | [Was deprioritized in favor of APC tree](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Meeting-Protocol-07.10---10.10/_edit) |
+|UF9.*| 🟡 | [AML export was focused](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Meeting-Protocol-19.09). [Other exports can be added through plugin mechanism](https://github.com/EPDF-Extractor/indu-doc-transformer/pull/109) |
+|UF10.* | ✅ | [See here](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Architecture#latest-version-internal-structure) |
+|UF20.* | ✅ | [See here](https://github.com/EPDF-Extractor/indu-doc-transformer/issues/79) 
+|UF12 | ✅ | [Performed through page setup](https://github.com/EPDF-Extractor/indu-doc-transformer/issues/19)
+|UF21 | ✅ | Provided on the page basis. See picture 8 |
+|UC1 | ✅ | Stored as a db file. [Structure see here](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Architecture#latest-version-internal-structure) |
+|UC2 | ✅ | Stored as a db file using relational db |
+|UC3 | ✅ | [Ensured that deps follow MIT](https://github.com/EPDF-Extractor/indu-doc-transformer/pull/101) |
+|UC4 | ✅ | [Implemented plugin mechanism](https://github.com/EPDF-Extractor/indu-doc-transformer/pull/109) |
+|UC5 | ✅ | [System is available using CLI](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/CLI) |
+|UC6 | ✅ | The system is indeed written in python |
+|UC7 | ✅ | Available [here](https://indudoc.dev/) |
+|UC8 | ✅ | The code is indeed written in English |
+|UF14, UF15 | 🟡 | [Was deprioritized](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Iteration-3-%E2%80%90-Meeting-05.07.). [Plugin mechanism was implemented to support extension](https://github.com/EPDF-Extractor/indu-doc-transformer/pull/109) |
 
 
-Picture 1
-<img width="1031" alt="image" src="https://github.com/user-attachments/assets/1cda9fef-db4c-4a73-bf48-f76b0639b490" />
+### Picture 1
+<img width="531" alt="image" src="https://github.com/user-attachments/assets/1cda9fef-db4c-4a73-bf48-f76b0639b490" />
+
+### Picture 2
+<img width="307" alt="image" src="https://github.com/user-attachments/assets/e9af6e54-3e5b-45b9-b246-5d3f101aa7c7" />
+
+### Picture 3
+<img width="373" alt="image" src="https://github.com/user-attachments/assets/9c5df347-ef90-4d86-8c75-d27f8cdbe590" />
+
+### Picture 4
+<img width="553" alt="image" src="https://github.com/user-attachments/assets/25e740b9-85c3-4e7a-822b-738e8c14881d" />
+
+### Picture 5
+<img width="402" alt="image" src="https://github.com/user-attachments/assets/5f29cdf3-c84d-4f4c-9562-df6f6ed3b9ac" />
+
+### Picture 6
+<img width="504" alt="image" src="https://github.com/user-attachments/assets/fdbfe2e6-7522-48c5-9f20-d9c20f1ebd98" />
+
+### Picture 7
+<img width="408" alt="image" src="https://github.com/user-attachments/assets/62334119-6f7a-4a3a-b8f5-bc011d74a136" />
+
+### Picture 8 
+<img width="270" alt="image" src="https://github.com/user-attachments/assets/4145d7c9-8697-4b7b-b6ee-da7f15cbb088" />
+
 
