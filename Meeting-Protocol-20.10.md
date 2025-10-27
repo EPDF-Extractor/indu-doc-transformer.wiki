@@ -38,3 +38,8 @@ How to add a table (current version)
 - write clearly about architectural distinction between Links & Conbnections
 - = aspect can be empty if cable, but overall do not need infere empty aspects
 - APC tree impossible - not enough info in the sample doc
+
+## Decisions
+- do e2e tests
+- write documentation
+
