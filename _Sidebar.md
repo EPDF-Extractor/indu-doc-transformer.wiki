@@ -5,9 +5,10 @@
   * [Command-line Interface](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/CLI)
 
 ## 🏗️ [Architecture](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Architecture)
-* ### [ADD Iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
-* ### [ADD Iteration #2](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%232)
-* ### [ADD Iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-%E2%80%90-Page-processing-&-Table-extraction)
+* ### [ADD Iteration #1 - top level architecture & internal data structure](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
+* ### [ADD Iteration #2 - refining architecture](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%232)
+* ### [ADD Iteration #3 - page processing](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-%E2%80%90-Page-processing-&-Table-extraction)
+* ### [ADD Iteration #5 - building AML](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-%E2%80%90-building-AML)
 
 ## 👥 [Team Roles](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Team-Roles)
 ## 🌻 [Quality Plan](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Quality-Plan)
