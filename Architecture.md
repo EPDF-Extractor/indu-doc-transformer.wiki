@@ -136,4 +136,8 @@ CRN9 | | | |
 | | CRN11 | | | At [iteration #2](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%232)
 | | CRN12 | | | At [iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction)
 
+### Latest version internal structure:
+<img width="1249" alt="image" src="https://github.com/user-attachments/assets/3a973328-2de8-41a4-b78a-f0781dadbf2b" />
+
+
 
