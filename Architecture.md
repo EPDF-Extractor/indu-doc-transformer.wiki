@@ -146,10 +146,6 @@ CRN9 | | | |
 #### Top level architecture - layered
 <img width="480" alt="image" src="https://github.com/user-attachments/assets/d66d02d5-9800-414a-872e-bb54c2af67a6" />
 
-#### EPlan PDF parser plugin pipeline:
-<img width="991" alt="image" src="https://github.com/user-attachments/assets/7984282c-1351-4c5e-9b64-9ee2bc4517ff" />
-
-
 #### Core structure:
 <img width="921" alt="image" src="https://github.com/user-attachments/assets/5c7f6f12-b0d1-4927-ad7d-d54ba97c6492" />
 
@@ -159,4 +155,8 @@ CRN9 | | | |
 Example object diagram:
 <img width="967" alt="image" src="https://github.com/user-attachments/assets/f1ea4e2c-0421-4933-afca-716a9b24c1a1" />
 
+#### EPlan PDF parser plugin pipeline:
+<img width="991" alt="image" src="https://github.com/user-attachments/assets/7984282c-1351-4c5e-9b64-9ee2bc4517ff" />
 
+#### AML Builder plugin class diagram:
+<img width="961" alt="image" src="https://github.com/user-attachments/assets/7e0c747f-0b47-4a30-8e2d-98fbd356098b" />
