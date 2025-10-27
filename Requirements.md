@@ -138,5 +138,12 @@ And eventually, all additional information discovered per object
 - **UF13** The system can provide a chat-like interface.
 
 ## Test of the system against requirements (27.10)
-|-|-|-|
-|UF1.1| done | |
+
+Requirement | Implemented Fully (✅)/ Partially (🟡) / Not (❌)  | Additional Info
+| -- | -- | -- |
+|UF1.1| ✅ | See picture 1|
+
+
+Picture 1
+<img width="1031" alt="image" src="https://github.com/user-attachments/assets/1cda9fef-db4c-4a73-bf48-f76b0639b490" />
+
