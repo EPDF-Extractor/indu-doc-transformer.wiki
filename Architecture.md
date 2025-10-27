@@ -1,5 +1,7 @@
 Architecture design is based on ADD3.0.
 
+[Latest version](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Architecture/_edit#latest-architecture-version-summary)
+
 ## Glossary
 
 - **Prefix**/**Separator** - + ++ - = == / : & 
@@ -139,8 +141,22 @@ CRN9 | | | |
 | | | CRN12 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
 | | | CRN13 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
 
-### Latest version internal structure:
-<img width="1249" alt="image" src="https://github.com/user-attachments/assets/3a973328-2de8-41a4-b78a-f0781dadbf2b" />
+### Latest architecture version summary:
 
+#### Top level architecture - layered
+<img width="480" alt="image" src="https://github.com/user-attachments/assets/d66d02d5-9800-414a-872e-bb54c2af67a6" />
+
+#### EPlan PDF parser plugin pipeline:
+<img width="991" alt="image" src="https://github.com/user-attachments/assets/7984282c-1351-4c5e-9b64-9ee2bc4517ff" />
+
+
+#### Core structure:
+<img width="921" alt="image" src="https://github.com/user-attachments/assets/5c7f6f12-b0d1-4927-ad7d-d54ba97c6492" />
+
+#### Latest version internal structure:
+<img width="949" alt="image" src="https://github.com/user-attachments/assets/3a973328-2de8-41a4-b78a-f0781dadbf2b" />
+
+Example object diagram:
+<img width="967" alt="image" src="https://github.com/user-attachments/assets/f1ea4e2c-0421-4933-afca-716a9b24c1a1" />
 
 
