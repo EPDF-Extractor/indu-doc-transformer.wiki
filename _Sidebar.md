@@ -1,5 +1,8 @@
 # 🏠 [Home](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki)
 
+## 👥 [Team Roles](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Team-Roles)
+## 🌻 [Quality Plan](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Quality-Plan)
+
 ## 📋 [Requirements](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Requirements)
 * ### [User Workflow](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/User-Workflow)
   * [Command-line Interface](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/CLI)
@@ -9,9 +12,6 @@
 * ### [ADD Iteration #2 - refining architecture](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%232)
 * ### [ADD Iteration #3 - page processing](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-%E2%80%90-Page-processing-&-Table-extraction)
 * ### [ADD Iteration #5 - building AML](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-%E2%80%90-building-AML)
-
-## 👥 [Team Roles](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Team-Roles)
-## 🌻 [Quality Plan](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Quality-Plan)
 
 ## 🔍 User Guides
 * ### [Search Query Language User Guide](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Search-Query-Language)
