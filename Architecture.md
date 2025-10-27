@@ -95,13 +95,13 @@ UC1.3 | | | |
 | | UC1.4 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
 UC1.5 | | | |
 UC1.6 | | | |
-UC1.7 | | | |
+| | | UC1.7 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
 UC1.8 | | | |
-UC1.9 | | | |
+| | | UC1.9 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
 UC2.1 | | | |
 UC2.2 | | | |
-| | UC2.3 | | | At [iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction)
-| | UC2.4 | | | At [iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction)
+| | | UC2.3 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
+| | | UC2.4 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
 | | UC2.5 | | | At [iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction)
 | | UC3.1 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
 | | UC3.2 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
@@ -115,7 +115,7 @@ UC2.2 | | | |
 UC6.1 | | | |
 UC7 | | | |
 | | QA1 | | | At [iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction)
-| | QA2 | | | At [iteration #2](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%232)
+| | | QA2 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
 | | QA3 | | | At [iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction)
 | | QA4 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
 | | QA5 | | | At [iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction)
@@ -123,7 +123,7 @@ UC7 | | | |
 | | QA7 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
 | | QA8 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
 CON1 | | | |
-CON2 | | | |
+| | | CON2 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
 | | CON3 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
 | | CRN1 | | | At [iteration #2](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%232)
 | | CRN2 | | | At [iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction)
@@ -136,8 +136,8 @@ CRN8 | | | |
 CRN9 | | | |
 | | CRN10 | | | At [iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction)
 | | CRN11 | | | At [iteration #2](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%232)
-| | CRN12 | | | At [iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction)
-CRN13 | | | |
+| | | CRN12 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
+| | | CRN13 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
 
 ### Latest version internal structure:
 <img width="1249" alt="image" src="https://github.com/user-attachments/assets/3a973328-2de8-41a4-b78a-f0781dadbf2b" />
