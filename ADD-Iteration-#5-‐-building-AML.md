@@ -33,14 +33,37 @@ IEs can be mapped to God's concepts: XTarget, Aspects, Connection, Pins & Links 
 
 For every concept of God, GUID is required (CON2, CRN13). This is partially done in [ADD iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction), where uniqueness had to be ensured. It is possible to use this uniquenes to generate GUIDs. This is enough to use it as DiamondId - persistent id unique per object (not per file). To promote this id to GUID, *id is salted with the tree name*. However, this is not enough for **Aspects** as they can appear multiple times in the same tree. To solve this, Aspects have to recursively accumulate their GUID as well as their BMK. This is respected in result class diagram.
 
+Internal representation must be mapped to AML primitives:
+- XTarget -> InternalElement (but it must also contatin all connection points and connections inside)
+- Pin (connection point) -> InternalElement + ExternalInterface
+- Link -> InternalElement + 2*ExternalInterface + InternalLink
+- Attribute -> Attribute
+XTarget after it parsed does not include its connection points and connections => do preprocessing first
+Thus, AMLBuilder process has 2 stages:
+1. Preprocessing
+2. AML-Building. 
+
 As customization of behavior is required on such a level, abstractions were designed so AML building can be later extended or alterted.
 There are no good alternatives in case of such limited information.
 
-Class diagram.
+#### Class diagram.
 <img width="1021" alt="image" src="https://github.com/user-attachments/assets/563462f5-65e4-464e-893d-edd9743b1b3e" />
 
 Abstractions are in the white color, specializations are in the purple color.
 
+#### AML Abstractions:
+Base abstractions of AML Builder are located in `aml_abstractions.py`.
+Out of them any AML document can be composed.
+- ISerializeable - interface for all elements that can appear in the AML.
+- InternalAttribute - represents AML Attribute
+- InternalLink
+- ExternalInterface
+- InternalElementBase - abstract class for custom behavior based on Internal Element concept. Has GUID
+- TreeNode - helper class to form a tree of InternalElements
+- InstanceHierarchy
+- CAEXFile - top level of AML hierarchy. 
+
+#### Extension
 To extend this behavior, custom tree building has to be performed, or/and custom classes has to be written and populated.
 If done so, AML creation is as simple as calling serialize once on the CAEXFile.
 
