@@ -82,6 +82,7 @@ CRN9 | Data Enhancement | Mechanism to enrich objects with attributes and relati
 CRN10 | Language Handling | Extraction from tables in different languages. | UF11
 CRN11 | UI Flexibility | Supporting both traditional GUI (tree preview) and chat-like interaction. | UF6, UF13
 CRN12 | Flexibility | System must discover, process, and store all information discovered per object. | UF6.3
+CRN13 | Data Persistence | Created objects must have guids which are persistent through PDF extractions. | UF20
 
 ## Current state:
 
