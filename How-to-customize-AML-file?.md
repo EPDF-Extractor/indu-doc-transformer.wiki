@@ -43,6 +43,9 @@ Their differences are:
 - InternalXTarget has ...OrientedReferenceDesignation (tag part related to speciefic aspect)
 - InternalXTarget is created earlier that it can be populated with links and 
 
+## Current AML structure implemented based on available materials
+<img width="1564" alt="image" src="https://github.com/user-attachments/assets/405295a5-48c9-43ae-adc7-def7b20b2ea9" />
+
 # How to Customize?
 There are few points of customization:
 1. Writing custom `build_tree` function. InstanceHierarchy by itself does not enforce any rules on the tree, only that root `TreeNode` has `item=None`, and `TreeNode` accepts only InternalElement objects (based on `InternalElementBase`)
