@@ -29,6 +29,9 @@
 #### Topic 4 - Open Discussion
 
 # Discussion
+- defer attribute editing
+- priority internatianalization
+- priority to APC tree builder
 
 # Tasks
 - diamondId - must be always on top
