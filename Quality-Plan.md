@@ -35,3 +35,10 @@ Each critical feature should be covered by the appropriate combination of tests 
   - Publish test and coverage reports for reviewer inspection.
 - Use CodeQL (or equivalent static analysis) in CI to identify potential vulnerabilities and code-quality issues.
 - Builds and deployment pipelines are triggered on merges to the main branch to ensure stability.
+
+## Defenition of Ready
+
+## Defenition of Done
+
+## Change management handling:
+see [Contributing Guidelines](CONTRIBUTING.md)
