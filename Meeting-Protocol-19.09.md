@@ -1,3 +1,5 @@
+Focus AMl export as the one required (by itself is an XML with certain rules)
+
 AML document:
 - 4 structures
   - functional (only objects with functional separators are here)
