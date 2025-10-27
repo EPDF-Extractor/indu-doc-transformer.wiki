@@ -36,6 +36,10 @@ Each critical feature should be covered by the appropriate combination of tests 
 - Use CodeQL (or equivalent static analysis) in CI to identify potential vulnerabilities and code-quality issues.
 - Builds and deployment pipelines are triggered on merges to the main branch to ensure stability.
 
+## Goal alignment
+- to ensure quality and alignment of the project with its goals, meetings with a customer are conducted on the weekly basis.
+- every two weeks when iteration stops, results are wrapped and presented, feedback is received, next iteration goals are adjusted
+
 ## Defenition of Ready
 - user story from the meeting is well-documented into issue(s)
 - complexity has been estimated
