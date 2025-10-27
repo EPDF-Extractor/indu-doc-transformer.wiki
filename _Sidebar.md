@@ -1,7 +1,5 @@
 # 🏠 [Home](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki)
 
----
-
 ## 📋 [Requirements](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Requirements)
 * ### [User Workflow](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/User-Workflow)
   * [Command-line Interface](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/CLI)
