@@ -1,5 +1,7 @@
-# Agenda
-- 20.10 1 - 2 PM
+# Meeting
+- 20.10 3 - 4 PM
+
+## Agenda
 #### Topic 0 - Organization Stuff
 #### Topic 1 - Page Configuration Tool
 - Dynamic extraction setup tool
@@ -10,7 +12,7 @@ How to add a table (current version)
 - Query Search Language documentation
 #### Topic 5 - Open Discussion
 
-# Decisions
+## Decisions
 - document db representation plugin and how to use it
 - prepare meeting with EPlan experts
 - attributes are only inside ECAD tree => make AML pluigin extensable
@@ -19,3 +21,20 @@ How to add a table (current version)
   - plugin architecture
   - manager stuff
   - ui
+- Meeting with EPlan experts announced
+
+# Meeting
+- 24.10 1 - 2 PM
+## Agenda
+ • Architecture overview
+ • PDF extraction challenges
+ • Core data structure
+ • How we understand AML structure
+ • What we do not understand
+ • Demonstration of current progress
+
+## Discussion
+- Drawings are key information 
+- write clearly about architectural distinction between Links & Conbnections
+- = aspect can be empty if cable, but overall do not need infere empty aspects
+- APC tree impossible - not enough info in the sample doc
