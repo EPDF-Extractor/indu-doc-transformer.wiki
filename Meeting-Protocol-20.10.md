@@ -42,4 +42,6 @@ How to add a table (current version)
 ## Decisions
 - do e2e tests
 - write documentation
+- test the tool against requirements list
+- wrap up
 
