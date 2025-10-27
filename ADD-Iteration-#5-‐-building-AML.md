@@ -50,6 +50,6 @@ A separate plugin structure for AML formation has been created.
 It accepts internal structure and maps it onto AML concepts.
 
 Addressed: 
-Partially - UC1.7, UC2.3, UC2.4, QA2, CRN12
-Fully - UC1.9, CON2, CRN13
+- Partially - UC1.7, UC2.3, UC2.4, QA2, CRN12
+- Fully - UC1.9, CON2, CRN13
 
