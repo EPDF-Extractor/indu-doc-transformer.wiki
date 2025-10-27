@@ -181,6 +181,10 @@ Requirement | Implemented Fully (✅)/ Partially (🟡) / Not (❌)  | Additiona
 |UC7 | ✅ | Available [here](https://indudoc.dev/) |
 |UC8 | ✅ | The code is indeed written in English |
 |UF14, UF15 | 🟡 | [Was deprioritized](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Iteration-3-%E2%80%90-Meeting-05.07.). [Plugin mechanism was implemented to support extension](https://github.com/EPDF-Extractor/indu-doc-transformer/pull/109) |
+|UF19.* | ✅ | The system provides [CLI](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/CLI) and [GUI](https://indudoc.dev/) interfaces |
+|UC11 | ✅ | Simplified object diagram of AML tree can be located [here](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/How-to-customize-AML-file%3F/_edit#current-aml-structure-implemented-based-on-available-materials) |
+|UF13 | ❌ | Did not fit into effort distribution |
+
 
 
 ### Picture 1
