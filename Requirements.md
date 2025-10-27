@@ -136,3 +136,7 @@ And eventually, all additional information discovered per object
     - **UF11.5.3** BMK = joined full aspect string (including empty aspects higher in the hierarchy)
   
 - **UF13** The system can provide a chat-like interface.
+
+## Test of the system against requirements (27.10)
+|-|-|-|
+|UF1.1| done | |
