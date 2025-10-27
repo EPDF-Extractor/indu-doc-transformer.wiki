@@ -43,7 +43,7 @@ And eventually, all additional information discovered per object
 - **UF3** The system must extract all objects found in PDF for User (comm. object list is similar to the "Betriebsmittelliste" = “Device tag list” structure in the PDF). 
 	- _(source email 14.07, 2)_
 	- **UF3.1** The system must extract from structured data (=tables) (source email 14.07, 5)
-	- **UF3.2** The system should extract from unstructured data (=any other place where object is referenced by tag)
+	- **UF3.2** The system can extract from unstructured data (=any other place where object is referenced by tag)
 - **UF4** The system must extract following information for each object for External Processor:
   - **UF4.1** Tag (source: email 14.07, XML)
   - **UF4.2** Name (source: email 14.07, XML)
@@ -53,7 +53,7 @@ And eventually, all additional information discovered per object
   - **UF4.6** Page references where the object was found
   - **UF4.7** Other existing attributes
   - _(source: email 14.07, 5; XML; example PDF)_
-- **UF5** The system must extract following information for each connection for External Processor:
+- **UF5** The system should extract following information for each connection for External Processor:
   - **UF5.1** Connection endpoints (From/To, “von/bis”):
     - **UF5.1.1** Target Designations (Object from, Object to)
     - **UF5.1.2** Connection points (pin from, pin to)
@@ -90,11 +90,11 @@ And eventually, all additional information discovered per object
   - **UF16.1** The system must allow changing the priority of the levels
   - **UF16.2** The system must allow changing separators of the levels
   - **UF16.3** The system can allow changing visibility of aspect in the export view
-- **UF8** The system should allow enhancement of object data:
+- **UF8** The system can allow enhancement of object data:
   - **UF8.1** Add attributes to objects.
   - **UF8.2** Define relations between objects.
 
-- **UF9** The system must generate export:
+- **UF9** The system should generate export:
   - **UF9.1** JSON export.
   - **UF9.2** XML export.
 - **UF10** The system should have following internal structure:
@@ -183,6 +183,7 @@ Requirement | Implemented Fully (✅)/ Partially (🟡) / Not (❌)  | Additiona
 |UF14, UF15 | 🟡 | [Was deprioritized](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Iteration-3-%E2%80%90-Meeting-05.07.). [Plugin mechanism was implemented to support extension](https://github.com/EPDF-Extractor/indu-doc-transformer/pull/109) |
 |UF19.* | ✅ | The system provides [CLI](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/CLI) and [GUI](https://indudoc.dev/) interfaces |
 |UC11 | ✅ | Simplified object diagram of AML tree can be located [here](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/How-to-customize-AML-file%3F/_edit#current-aml-structure-implemented-based-on-available-materials) |
+| UF11.3 | ❌ | After talk with experts [it was stated](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Meeting-Protocol-20.10) that it is impossible with providen inputs |
 |UF13 | ❌ | Did not fit into effort distribution |
 
 
