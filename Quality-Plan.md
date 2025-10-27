@@ -41,4 +41,4 @@ Each critical feature should be covered by the appropriate combination of tests 
 ## Defenition of Done
 
 ## Change management handling:
-see [Contributing Guidelines](CONTRIBUTING.md)
+see [Contributing Guidelines](https://github.com/EPDF-Extractor/indu-doc-transformer/blob/master/CONTRIBUTING.md)
