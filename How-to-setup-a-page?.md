@@ -50,7 +50,15 @@ If extraction algorithm requires additional parms - add them to the json
 ```
 
 Manual editing can be helpful in all the cases when the tool is just an overkill:
-- Usecase 1 - changing the PDF language (assuming the ROIs
+- Usecase 1 - changing the PDF language (assuming the ROIs are the same)
+  - just modify `search_name` accordingly for each page
+- Usecase 2 - changing attributes name
+  - go to `column_setup` of desired table and change names there (only of non-key columns, startion with capital letter). Ensure uniqueness!
+- Usecase 3 - too many tables detected: but the table amount is dynamic:
+  - make `expected_num_tables` big enough
+- Usecase 4 - manual ROI editing.
+  - very simple to do, go to pdf editor which shows position of cursor in the pdf page (not in pixels, in points).
+  - find starting and ending points of ROI, enter them [start, y start, x end, y end]
 
 # Page Setup Tool
 
