@@ -2,7 +2,7 @@
 
 Below you can find a page setup extensible json settings structure. 
 
-If extraction algorithm requires additional parms - add them here
+If extraction algorithm requires additional parms - add them to the json
 
 **Warning!** JSON does not support comments - they are here purely for better understanding of fields purpose 
 
