@@ -1,7 +1,7 @@
 ### Step 1. Review Inputs.
 
 
-[see here for full list](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Architecture/_edit#inputs)
+[see here for full list](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Architecture#inputs)
 
 ### Step 2. Identification of drivers to address.
 
