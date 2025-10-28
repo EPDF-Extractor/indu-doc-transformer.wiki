@@ -1,5 +1,4 @@
-# Search Query Language User Guide
-
+# Search Query Language 
 The Search Query Language allows you to search and filter documents or data in the Indu Doc Transformer tool. Use it to find specific items by tags, paths, attributes, and values.
 
 ## How It Works
