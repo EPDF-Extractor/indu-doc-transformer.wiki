@@ -156,7 +156,7 @@ Requirement | Implemented Fully (✅)/ Partially (🟡) / Not (❌)  | Additiona
 |UF1.1| ✅ | See picture 1|
 |UF1.2| ✅ | See picture 1|
 |UF1.3| ✅ | See picture 1|
-|UF1.4| ❌ | [Was deprioritized in favor of APC tree](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Meeting-Protocol-07.10---10.10/_edit) |
+|UF1.4| ❌ | [Was deprioritized in favor of APC tree](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Meeting-Protocol-07.10---10.10) |
 |UF1.5| ✅ | See picture 1|
 |UF2| ✅ | See picture 1|
 |UF3| ✅ | |
@@ -175,7 +175,7 @@ Requirement | Implemented Fully (✅)/ Partially (🟡) / Not (❌)  | Additiona
 |UF7.\*, UF17.\* | ✅ | Separators and levels are retrieved from config, their position refer to their priority |
 |UF16.*| ✅ | See picture 7. For CLI [JSON settings file](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/CLI#configuration-file-format) must be edited directly |
 |UF16.*| ✅ | See picture 7 |
-|UF8.*| ❌ | [Was deprioritized in favor of APC tree](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Meeting-Protocol-07.10---10.10/_edit) |
+|UF8.*| ❌ | [Was deprioritized in favor of APC tree](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Meeting-Protocol-07.10---10.10) |
 |UF9.*| 🟡 | [AML export was focused](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Meeting-Protocol-19.09). [Other exports can be added through plugin mechanism](https://github.com/EPDF-Extractor/indu-doc-transformer/pull/109) |
 |UF10.* | ✅ | [See here](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Architecture#latest-version-internal-structure) |
 |UF20.* | ✅ | [See here](https://github.com/EPDF-Extractor/indu-doc-transformer/issues/79) 
@@ -191,7 +191,7 @@ Requirement | Implemented Fully (✅)/ Partially (🟡) / Not (❌)  | Additiona
 |UC8 | ✅ | The code is indeed written in English |
 |UF14, UF15 | 🟡 | [Was deprioritized](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Iteration-3-%E2%80%90-Meeting-05.07.). [Plugin mechanism was implemented to support extension](https://github.com/EPDF-Extractor/indu-doc-transformer/pull/109) |
 |UF19.* | ✅ | The system provides [CLI](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/CLI) and [GUI](https://indudoc.dev/) interfaces |
-|UC11 | ✅ | Simplified object diagram of AML tree can be located [here](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/How-to-customize-AML-file%3F/_edit#current-aml-structure-implemented-based-on-available-materials) |
+|UC11 | ✅ | Simplified object diagram of AML tree can be located [here](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/How-to-customize-AML-file%3F#current-aml-structure-implemented-based-on-available-materials) |
 | UF11.3 | ❌ | After talk with experts [it was stated](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Meeting-Protocol-20.10) that it is impossible with providen inputs |
 |UF13 | ❌ | Did not fit into effort distribution |
 
