@@ -65,5 +65,5 @@ How to add a table (current version)
   - builders (pipe&filter, details)
   - deplioyment view
 - Infrastructure section
-= PM stuff - add complexity and time constr??
+- PM stuff - add complexity and time constr??
 
