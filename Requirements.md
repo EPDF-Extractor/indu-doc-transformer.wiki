@@ -91,7 +91,7 @@ Following notation is used:
 	- **UF7.1** Separator must consist of one or combination of symbols. 
 	- **UF7.2** Separator must be unique.
 	- **UF7.3** Separator must correspond to a level with a priority.
-        - **UF7.4** The System must parse separators from object tags.
+	- **UF7.4** The System must parse separators from object tags.
 - **UF17** The system must have levels.
   - **UF17.1** level must have type (e.g., plant, component). _(source: project task presentation, pg. 7)_
   - **UF17.2** level must have priority.
@@ -111,9 +111,9 @@ Following notation is used:
 	- **UF10.2** A list of connection.
 	- **UF10.3** An object can have any number of attributes.
 	- **UF10.4** Levels configuration.
-        - **UF10.5** Pages configuration.
-        - **UF10.6** A list of aspects.
-        - **UF10.7** A list of connection points / pins.
+	- **UF10.5** Pages configuration.
+	- **UF10.6** A list of aspects.
+	- **UF10.7** A list of connection points / pins.
 - **UF20** The system must create guids persistent through extractions.
   - **UF20.1** - for objects
   - **UF20.2** - for connections
