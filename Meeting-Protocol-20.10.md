@@ -46,3 +46,24 @@ How to add a table (current version)
 - test the tool against requirements list
 - wrap up
 
+# Meeting 30.10
+
+- create a single document with all links
+- write tests
+- blackbox stuff?
+- CI/CD structure
+- write code documentation
+- ADD architecture 
+  - finalize iteration order
+  - add ite for plugins
+  - update ite2 and ite3 
+  - update DB structure
+- architecture to file mapping
+- architecture overview (all latest stuff)
+  - architecture component connector stuff
+  - Central repository style
+  - builders (pipe&filter, details)
+  - deplioyment view
+- Infrastructure section
+= PM stuff - add complexity and time constr??
+
