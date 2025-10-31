@@ -33,10 +33,7 @@ Iteration goal: Designing a modular plugin architecture to support multiple docu
 
 ### Design Analysis:
 
-The system must support multiple document types (PDF, SVG, JPG) per UC1.1-1.3. Each format has unique characteristics:
-- **PDF**: Structured text and graphics, table extraction, multi-page processing
-- **SVG**: Vector graphics, symbol recognition (CRN8)
-- **JPG**: Raster images, OCR requirements, computer vision (CRN8)
+The system must support multiple document types (e.g. PDF, SVG, JPG) per UC1.1-1.3. Each format has unique characteristics.
 
 **Key Design Questions:**
 1. How should different document types be handled to satisfy QA2 (interoperability)?
