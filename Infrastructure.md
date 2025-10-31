@@ -86,7 +86,7 @@ This document describes the infrastructure, tooling, and support systems for the
 ### Project Board
 
 - **GitHub Projects**: Team planning and sprint management
-- Location: `https://github.com/orgs/EPDF-Extractor/projects/5`
+- Location: [[text](https://github.com/orgs/EPDF-Extractor/projects/5)](https://github.com/orgs/EPDF-Extractor/projects/5)
 
 ---
 
