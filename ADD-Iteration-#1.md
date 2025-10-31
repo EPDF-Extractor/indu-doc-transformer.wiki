@@ -18,16 +18,16 @@ Elements to refine: Top level system architecture, internal data structure.
 
 Decision | Description | Addresses | Pros | Cons
 -- | -- | -- | -- | --
-Alt 1 - Shared Data/Repository | Canonical Data Model (Shared Data viewtype). As our system must support heterogeneous input and output formats, we introduce a shared internal representation managed by the core (CON3). The architecture separates parsing (input side) and generation (output side) components, both operating over a canonical data structure. Extensibility is achieved via plugin connectors. | QA2, QA3 | Clear separation of concerns between input and output. Unified source of truth. Easy to extend with new parsers/exporters.  | Potential performance overhead (QA4). Increased abstraction complexity.
+Alt 1 - Shared Data/Repository | Canonical Data Model (Shared Data viewtype). As our system must support heterogeneous input and output formats, we introduce a shared internal representation managed by the core (CON3). The architecture separates parsing (input side) and generation (output side) components, both operating over a canonical data structure. Extensibility is achieved via plugin connectors. | QA2, QA3 | Clear separation of concerns between input and output. Unified source of truth. Easy to extend with new parsers/exporters.  | Potential performance overhead (QA4). Increased abstraction complexity. Must create common internal data structure (data schema). 
 Alt 2 - Pipe&Filter | Format-specific Data Model. Each parser produces its own internal data, passed directly to its paired exporter. | QA2, QA6 | Highly optimized parsers per format. Simpler one-to-one data flows. | Redundant logic. No single internal representation → harder maintenance (QA3). Consistency issues across formats.
 Alt 3 - SOA | Each transformation or parsing concern would be a standalone service communicating via APIs. | | Scalability. Independent deployment. | Overkill as the system is used in a small scale
 Alt 4 - Pub&Sub | Rule-Driven transformation engine with rule setup. Transformation logic defined via configurable rules at runtime. | QA6, QA3 | Extreme flexibility. Runtime adaptability | Complex rule management. Performance risk. High learning curve.
 
 **Alt 1 - Shared Repository** c&c viewtype matches best for required system setup as small but powerful tool. Addresses QA3, QA4, QA2 while keeping complexity normal for small team and limited time.
 Provides a central internal data model enabling:
-- clear separation between parsing and output generation,
-- high extensibility via plugins,
-- and easier long-term maintainability and consistency.
+- clear separation between parsing (sources) and output generation (sinks),
+- high extensibility via plugins (as sources and sinks),
+- and easier long-term maintainability and consistency (centralized management).
 
 Shared Repository example structure:
 
@@ -62,6 +62,11 @@ Responsibilities, and Define Interfaces
 
 #### Refined system Context:
 <img width="851" alt="image" src="https://github.com/user-attachments/assets/0469919f-53c3-4587-959e-9b6a09189bf5" />
+
+#### Shared Repository Viewtype Instantiation
+
+<img width="844" alt="image" src="https://github.com/user-attachments/assets/698f8a80-6f90-4445-b40f-7bd4f1c42595" />
+
 
 #### Internal Data Structure (Schema):
 <img width="1969" alt="image" src="https://github.com/user-attachments/assets/1a806da5-a530-404d-be90-c60482782453" />
