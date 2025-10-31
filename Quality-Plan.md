@@ -22,7 +22,7 @@ Each critical feature should be covered by the appropriate combination of tests 
 - Target at least 80% code coverage for the codebase.
 - Target at least 90% coverage for critical modules.
   - Target is not 100% because python \_\_main\_\_ functionality which is not used in the end product is not tested.
-- Generate and review coverage reports on each pull request.
+- Generate and review coverage reports on each pull request (CI/CD).
 - Use coverage results to guide additional tests for untested critical paths.
 
 ## Peer Review and CI/CD
@@ -37,23 +37,26 @@ Each critical feature should be covered by the appropriate combination of tests 
 - Builds and deployment pipelines are triggered on merges to the main branch to ensure stability.
 
 ## Goal alignment
-- to ensure quality and alignment of the project with its goals, meetings with a customer are conducted on the weekly basis.
+
+- to ensure quality and alignment of the project with its goals, meetings with the customer are conducted on the weekly basis.
 - every two weeks when iteration stops, results are syncronized, wrapped, and presented, feedback is received, next iteration goals are adjusted
 
 ## Defenition of Ready
+
 - user story from the meeting is well-documented into issue(s)
 - complexity has been estimated
 - required data models and interfaces are available
 - no blocking issues/dependencies are identified
 
 ## Defenition of Done
-= Code is merged into master branch
-- tests are written up to required coverage and pass
+
+- Code is merged into master branch
+- Tests are written up to required coverage and pass
 - CodeQL checks pass
-- no unresolved issues remain
-- documentation is up to date
-- features are reviewed by the customer at the meeting
+- No unresolved issues remain
+- Documentation is up to date
+- Features are reviewed by the customer at the meeting
 
+## Change management handling
 
-## Change management handling:
-see [Contributing Guidelines](https://github.com/EPDF-Extractor/indu-doc-transformer/blob/master/CONTRIBUTING.md)
+See [Contributing Guidelines](https://github.com/EPDF-Extractor/indu-doc-transformer/blob/master/CONTRIBUTING.md)
