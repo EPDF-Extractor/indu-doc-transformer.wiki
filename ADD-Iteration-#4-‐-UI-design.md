@@ -60,13 +60,18 @@ Decisions:
   Page structure to include:
   - **Home Page** (`gui.py`): For file selection and initial actions. Provides PDF import, configuration management, page settings upload, data extraction controls, and export functionality. Displays imported files with processing status (processed/pending) and offers navigation to other views.
   
-  - **Tree View Page** (`tree_page.py`): Displays hierarchical structure of extracted targets with advanced search capabilities. Features a searchable tree with query syntax support (e.g., `@tag=E+A1`), collapsible nodes, and a split-panel layout showing object details including type, tag, GUID, attributes, and PDF page occurrences.
+  - **Tree View Page** (`tree_page.py`): Displays hierarchical structure of extracted targets with advanced search capabilities. Features a searchable tree with query syntax support.
   
-  - **Connections Page** (`connections_page.py`): Visualizes electrical connections between components. Provides filterable connection list with advanced query support, displays source-destination relationships, cable/medium information, pin-level links, and occurrence tracking across PDF pages.
+  - **Connections Page** (`connections_page.py`): Visualizes electrical connections between components. Provides filterable connection list with advanced query support.
   
-  - **PDF Preview Page** (`pdf_preview_page.py`): Enables PDF page navigation with object overlay and highlighting. Features synchronized PDF rendering with object detection, interactive highlighting of selected objects via checkboxes, grouped object display by type (targets, connections, errors), and page navigation controls.
+  - **PDF Preview Page** (`pdf_preview_page.py`): Enables PDF page navigation with object overlay and highlighting.
 
 - Implement global state management (`global_state.py`) with support for both browser-based multi-client sessions and standalone executable mode with native window option.
 
 - Create reusable UI components (`ui_components.py`) for consistent styling and behavior across pages, including collapsible sections, info cards, badges, and empty state displays.
 
+### Step 6: Sketch views and record design Decisions
+
+Folder Structure:
+
+![alt text](resources/image.png)
