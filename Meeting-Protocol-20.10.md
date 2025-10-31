@@ -50,7 +50,7 @@ How to add a table (current version)
 
 - create a single document with all links
 - write tests
-    - Integration? 
+    - <s>Integration? </s>
     - E2E?
     - Blackbox stuff?
 
@@ -62,10 +62,10 @@ How to add a table (current version)
   - update DB structure
 - architecture to file mapping
 - architecture overview (all latest stuff)
-  - architecture component connector stuff
-  - Central repository style
+  - <s>architecture component connector stuff</s>
+  - <s>Central repository style</s>
   - builders (pipe&filter, details)
-  - deployment view
+  - <s>deployment view</s>
 - Infrastructure section
   - CI/CD structure
 - PM stuff - add complexity and time constr??
