@@ -18,12 +18,21 @@ Elements to refine: Top level system architecture, internal data structure.
 
 Decision | Description | Addresses | Pros | Cons
 -- | -- | -- | -- | --
-Alt 1 | Canonical data model. As our system must support different inputs of different structure and provide different outputs, internal representation which must be kept by CON3, system is going to be split into two separate concerns: parsing input and building output. They share underlying internal data structure. Further behavior can be specified by plugins. | QA2, QA3 | Clear separation of concerns (inputs vs outputs). Easy to extend.  | Complexity risk (too generic). Additional transformation steps may cost performance (QA4).
-Alt 2 | Format-specific data model. | | Parsers can be highly optimized per input format. Simplifies exporter logic. |  No single source of truth causes redundancy. Harder to ensure consistency across exports QA2 QA6 Modifiability suffers (QA3).
-Alt 3 | Microservice | | | Overkill as the system is used in a small scale
-Alt 4 | Rule-Driven transformation engine with rule setup | QA6, QA3 | Extreme flexibility. Runtime modifications | Rule learning. Performance risks. Complex.
+Alt 1 - Shared Data/Repository | Canonical Data Model (Shared Data viewtype). As our system must support heterogeneous input and output formats, we introduce a shared internal representation managed by the core (CON3). The architecture separates parsing (input side) and generation (output side) components, both operating over a canonical data structure. Extensibility is achieved via plugin connectors. | QA2, QA3 | Clear separation of concerns between input and output. Unified source of truth. Easy to extend with new parsers/exporters.  | Potential performance overhead (QA4). Increased abstraction complexity.
+Alt 2 - Pipe&Filter | Format-specific Data Model. Each parser produces its own internal data, passed directly to its paired exporter. | QA2, QA6 | Highly optimized parsers per format. Simpler one-to-one data flows. | Redundant logic. No single internal representation → harder maintenance (QA3). Consistency issues across formats.
+Alt 3 - SOA | Each transformation or parsing concern would be a standalone service communicating via APIs. | | Scalability. Independent deployment. | Overkill as the system is used in a small scale
+Alt 4 - Pub&Sub | Rule-Driven transformation engine with rule setup. Transformation logic defined via configurable rules at runtime. | QA6, QA3 | Extreme flexibility. Runtime adaptability | Complex rule management. Performance risk. High learning curve.
 
-**Alt 1** matches best for required system setup as small but powerful tool. Addresses QA3, QA4, QA2 while keeping complexity normal for small team and limited time.
+**Alt 1 - Shared Repository** c&c viewtype matches best for required system setup as small but powerful tool. Addresses QA3, QA4, QA2 while keeping complexity normal for small team and limited time.
+Provides a central internal data model enabling:
+- clear separation between parsing and output generation,
+- high extensibility via plugins,
+- and easier long-term maintainability and consistency.
+
+Shared Repository example structure:
+
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/f27862c4-02f7-48da-8d72-d6bb77065679" />
+
 
 #### Internal data structure (CRN2, CRN4)
 
@@ -35,7 +44,7 @@ Alt 3 | Hybrid Meta + Fixed Core. Allows meta-attributes while including key fea
 
 **Alt 3** is the best for our case, as it allows for flexibility of Alt 1, while keeping efficiency of Alt 2. May introduce some redundancy. Inclusion of Alt 1 flexibility allows handling evolving requirements on early stages.
 
-- pipe & filter + layers (?)
+Individual processors/plugins may follow pipe & filter c&c viewtype.
 
 ### Step 5: Instantiate Architectural Elements, Allocate
 Responsibilities, and Define Interfaces
