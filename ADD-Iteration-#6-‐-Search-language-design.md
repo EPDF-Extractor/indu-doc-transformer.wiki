@@ -14,7 +14,7 @@ Iteration goal: Designing and implementing a search engine with a custom query l
 - UC3.4 - User can search objects by attribute value
 - UC3.5 - User can search connections by attribute name
 - UC3.6 - User can search connections by attribute value
-- QA8 - The system must search specified information in UC3* fast
+- QA8 - Performance: The system must search specified information in UC3* fast
 - CRN2 - Internal Data Representation must support versatile querying
 
 ### Step 3 & 4. Choose One or More Elements of the System to Refine and Identify Candidate Design Concepts

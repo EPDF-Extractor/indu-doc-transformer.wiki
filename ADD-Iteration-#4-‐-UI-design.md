@@ -74,4 +74,4 @@ Decisions:
 
 Folder Structure:
 
-![alt text](resources/image.png)
+![alt text](resources/gui_structure.png)
