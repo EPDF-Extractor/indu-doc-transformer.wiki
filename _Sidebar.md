@@ -28,6 +28,8 @@
 
 * ### [ADD Iteration #7 - plugin architecture & event-driven processing](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing)
 
+* ### [ADD Iteration #8 - database structure for data persistence](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%238---DB)
+
 ## User Guides
 
 * ### [Search Query Language User Guide](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Search-Query-Language)
