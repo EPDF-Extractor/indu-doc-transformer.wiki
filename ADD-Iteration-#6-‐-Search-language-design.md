@@ -44,7 +44,7 @@ After analyzing the requirements, the following query syntax was designed:
 
 **Components:**
 
-- **Tag pattern** (optional): Uses separators (`=`, `+`, `-`) to match XTarget/Connection tags
+- **Tag pattern** (optional): Uses separators (e.g. `=`, `+`, `-`) to match XTarget/Connection tags
 - **Filter expressions**: Begin with `@`, specify dotted paths through nested structures
 - **Parameters** (optional): Enclosed in parentheses `()` to filter within lists
 - **Value matching** (optional): `=value` for partial matching
@@ -59,6 +59,13 @@ After analyzing the requirements, the following query syntax was designed:
 
 #### Architecture Components:
 
+**Searcher Module (searcher.py)**
+
+- Responsible for executing search queries
+- Interfaces with God to retrieve indexed data
+- Processes filter objects to return matching GUIDs
+  
+
 **Query Language Grammar (lark_parser.py)**
 
 Using Lark parsing library, a formal grammar was defined:
@@ -67,19 +74,6 @@ Using Lark parsing library, a formal grammar was defined:
 - Parses dotted path notation for nested field access
 - Supports parameterized filtering for list elements
 
-
-#### Search Algorithm:
-
-1. Parse query string into tag pattern and filter list
-2. For each indexed object:
-   - Match tag pattern (if specified) using partial string matching
-   - For each filter:
-     - Navigate dotted path through nested structure
-     - Handle list elements with parameter filtering
-     - Apply value matching (partial string match)
-   - Return GUID if all filters match
-
-### Step 7: Perform analysis of current design and review
 
 #### Architectural Decisions:
 
@@ -123,6 +117,8 @@ Using Lark parsing library, a formal grammar was defined:
   - Matches user expectation (search within connections' links)
   - Enables powerful filtering like `@links.attributes(color)=blue`
 
+### Step 7: Perform analysis of current design and review
+
 #### Addressed Requirements:
 
 **Fully Addressed:**
@@ -134,12 +130,7 @@ Using Lark parsing library, a formal grammar was defined:
 - UC3.5 - Connection attribute name search
 - UC3.6 - Connection attribute value search
 
-**Partially Addressed:**
-
-- QA8 - O(n) search over indexed data, optimized with early termination
-- CRN2 - Versatile querying supported, but could be extended with more operators
-
-#### Integration Points:
+#### Integration Points
 
 - **God**: Provides XTarget and Connection data structures for indexing
 - **UI Layer**: Consumes search results (GUIDs) and search guide trees
