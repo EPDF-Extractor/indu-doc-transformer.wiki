@@ -67,6 +67,9 @@ Responsibilities, and Define Interfaces
 
 <img width="844" alt="image" src="https://github.com/user-attachments/assets/698f8a80-6f90-4445-b40f-7bd4f1c42595" />
 
+- extractor plugins as sources,
+- builder plugins as sinks,
+- control layer as both.
 
 #### Internal Data Structure (Schema):
 <img width="1969" alt="image" src="https://github.com/user-attachments/assets/1a806da5-a530-404d-be90-c60482782453" />
