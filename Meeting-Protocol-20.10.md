@@ -67,5 +67,6 @@ How to add a table (current version)
 - Infrastructure section
 - PM stuff - add complexity and time constr??
 
-- email Tina with finalization info
+- <s>email Tina with finalization info</s>
+- Ask Jan for his github email to grant access
 
