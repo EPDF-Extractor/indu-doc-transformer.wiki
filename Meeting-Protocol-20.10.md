@@ -50,8 +50,10 @@ How to add a table (current version)
 
 - create a single document with all links
 - write tests
-- blackbox stuff?
-- CI/CD structure
+    - Integration? 
+    - E2E?
+    - Blackbox stuff?
+
 - write code documentation
 - ADD architecture 
   - finalize iteration order
@@ -63,8 +65,9 @@ How to add a table (current version)
   - architecture component connector stuff
   - Central repository style
   - builders (pipe&filter, details)
-  - deplioyment view
+  - deployment view
 - Infrastructure section
+  - CI/CD structure
 - PM stuff - add complexity and time constr??
 
 - <s>email Tina with finalization info</s>
