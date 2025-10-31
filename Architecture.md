@@ -143,7 +143,11 @@ CRN9 | | | |
 
 ### Latest architecture version summary:
 
-#### Top level architecture - layered
+#### Top level system architecture - Shared Repository Viewtype:
+
+<img width="844" alt="image" src="https://github.com/user-attachments/assets/698f8a80-6f90-4445-b40f-7bd4f1c42595" />
+
+#### Layered architectural view:
 <img width="480" alt="image" src="https://github.com/user-attachments/assets/d66d02d5-9800-414a-872e-bb54c2af67a6" />
 
 #### Core structure:
@@ -154,6 +158,12 @@ CRN9 | | | |
 
 Example object diagram:
 <img width="967" alt="image" src="https://github.com/user-attachments/assets/f1ea4e2c-0421-4933-afca-716a9b24c1a1" />
+
+#### Implementation Structure:
+<img width="597" alt="image" src="https://github.com/user-attachments/assets/761b83ff-dc60-46fd-950e-0ec39f2b1e52" />
+
+#### Deployment structure:
+- as the system is small, non-distributed deployment is used.
 
 #### EPlan PDF parser plugin pipeline:
 <img width="991" alt="image" src="https://github.com/user-attachments/assets/7984282c-1351-4c5e-9b64-9ee2bc4517ff" />

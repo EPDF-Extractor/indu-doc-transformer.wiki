@@ -170,7 +170,6 @@ Requirement | Implemented Fully (✅)/ Partially (🟡) / Not (❌)  | Additiona
 |UF6.1 | ✅ | See picture 6 |
 |UF6.2 | ✅ | See picture 3 |
 |UF6.3 | ✅ | See picture 2 |
-|UF6.4 | 🟡 | CLI? |
 |UF6.5 | ✅ | See picture 6 |
 |UF7.\*, UF17.\* | ✅ | Separators and levels are retrieved from config, their position refer to their priority |
 |UF16.*| ✅ | See picture 7. For CLI [JSON settings file](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/CLI#configuration-file-format) must be edited directly |
