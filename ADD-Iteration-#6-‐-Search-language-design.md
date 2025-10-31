@@ -134,3 +134,7 @@ Using Lark parsing library, a formal grammar was defined:
 
 - **God**: Provides XTarget and Connection data structures for indexing
 - **UI Layer**: Consumes search results (GUIDs) and search guide trees
+
+
+-------
+Update: For the full guide and more examples, see: [Search User Guide](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Search-Query-Language)
