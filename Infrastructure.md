@@ -30,7 +30,7 @@ This document describes the infrastructure, tooling, and support systems for the
 - Branch strategy:
   - `master`: Main production branch
   - `dev`: Development branch
-  - Feature branches: Created from issues (e.g., `77-continuous-improvement-of-ui-2`)
+  - Feature branches: Created from issues (e.g., `77-continuous-improvement-of-ui`)
 
 ---
 
