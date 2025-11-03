@@ -1,6 +1,6 @@
 Architecture design is based on ADD3.0.
 
-[Latest version](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Architecture#latest-architecture-version-summary)
+[Latest version of diagrams/ ADD summary](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Architecture#latest-architecture-version-summary)
 
 ## Glossary
 
