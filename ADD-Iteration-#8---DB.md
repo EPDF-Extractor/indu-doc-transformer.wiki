@@ -17,6 +17,7 @@ Iteration goal: Designing a database schema to persist extracted data from docum
 - UC6.1 - User can define relations between Objects
 - CON3 - Data Persistence: Must store parsed data
 - CRN3 - Data Persistence: Choice of persistent storage
+- CRN9 - Data Enhancement: Mechanism to add object's attributes and relationships post-extraction
 - CRN13 - Data Persistence: Created objects must have GUIDs which are persistent through PDF extractions
 
 ### Step 3 & 4. Choose One or More Elements of the System to Refine and Identify Candidate Design Concepts
@@ -74,6 +75,7 @@ The schema reflects the internal structure: XTargets, Connections, Attributes, a
 | UC6.1 (Define relations) | Connections table with FKs | Fully Addressed |
 | CON3 (Persistence) | SQLite database storage | Fully Addressed |
 | CRN3 (Storage choice) | SQLite chosen for simplicity | Fully Addressed |
+| CRN9 (Data Enhancement) | INSERT/UPDATE through persistent storage and common access interface | Fully Addressed |
 | CRN13 (GUID persistence) | GUID as PK, deterministic generation | Fully Addressed |
 
 #### Integration:
