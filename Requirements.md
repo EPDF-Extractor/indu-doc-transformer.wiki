@@ -28,6 +28,8 @@ The object hierarchy (similar to the "Betriebsmittelbaum" structure in the PDF)
 Page references where the objects were found
 And eventually, all additional information discovered per object
 
+More user stories are in a raw state under the wiki's meetings section.
+
 ## Priority notation
 
 as discussed with the customer, certain requirements have higher priorities than other.
