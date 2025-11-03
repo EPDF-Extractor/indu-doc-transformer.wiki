@@ -129,7 +129,9 @@ Following notation is used:
 - **UC5** The system must be available for non-human users.
 - **UC6** The system must be written in python.
 - **UC7** The system should be deployed publicly.
-- **UC8** The code must be written in English.
+- **UC8** The system's source code must be written in English.
+- **UC9** The system's source code must be available publicly.
+- **UC10** The EPLAN PDFs used as an input for the system cannot be open to public in any form (including processing by LLMs).
 
 - **UF14** The system can extract objects and their information from vectorized images (SVG).
 - **UF15** The system can extract objects and their information from rasterized images (JPG).
