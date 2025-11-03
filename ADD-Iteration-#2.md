@@ -7,7 +7,7 @@
 
 Iteration goal: Selecting architectural concepts to structure the software.
 
-UC7, CRN1, CRN2, CRN4, CRN5, CRN11, CRN12, QA2, QA3
+UC7, CRN1, CRN2, CRN4, CRN11, CRN12, QA2, QA3
 
 ### Step 3 & 4.
 
@@ -51,7 +51,7 @@ Responsibilities, and Define Interfaces
 iteration goal and achievement of design purpose
 
 #### Partially addressed: 
-UC7, CRN1, CRN2, CRN4, CRN5, CRN11, CRN12, QA2, QA3
+UC7, CRN1, CRN2, CRN4, CRN11, CRN12, QA2, QA3
 
 
 
