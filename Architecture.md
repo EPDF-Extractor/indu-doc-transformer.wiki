@@ -91,55 +91,55 @@ CRN13 | Data Persistence | Created objects must have guids which are persistent 
 
 Not addressed | Partially addressed | Fully Addressed | Details | Last Edit
 -- | -- | -- | -- | --
-| | UC1.1 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
-UC1.2 | | | |
-UC1.3 | | | |
-| | UC1.4 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
-UC1.5 | | | |
-UC1.6 | | | |
+| | | UC1.1 | | At [iteration #7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing)
+| | UC1.2 | | | At [iteration #7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing)
+| | UC1.3 | | | At [iteration #7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing)
+| | | UC1.4 | | At [iteration #7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing)
+| | | UC1.5 | | At [iteration #8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%238---DB)
+| | | UC1.6 | | At [iteration #8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%238---DB)
 | | | UC1.7 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
-UC1.8 | | | |
+| | UC1.8 | | | At [iteration #7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing)
 | | | UC1.9 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
-UC2.1 | | | |
-UC2.2 | | | |
+| | UC2.1 | | | At [iteration #7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing)
+| | | UC2.2 | | At [iteration #4](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%234-‐-UI-design)
 | | | UC2.3 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
 | | | UC2.4 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
-| | UC2.5 | | | At [iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction)
-| | UC3.1 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
-| | UC3.2 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
-| | UC3.3 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
-| | UC3.4 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
-| | UC3.5 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
-| | UC3.6 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
-| | UC4 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
-| | UC5.1 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
-| | UC5.2 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
-UC6.1 | | | |
-UC7 | | | |
-| | QA1 | | | At [iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction)
-| | | QA2 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
+| | | UC2.5 | | At [iteration #4](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%234-‐-UI-design)
+| | | | UC3.1 | At [iteration #6](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%236-‐-Search-language-design)
+| | | UC3.2 | | At [iteration #6](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%236-‐-Search-language-design)
+| | | UC3.3 | | At [iteration #6](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%236-‐-Search-language-design)
+| | | UC3.4 | | At [iteration #6](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%236-‐-Search-language-design)
+| | | UC3.5 | | At [iteration #6](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%236-‐-Search-language-design)
+| | | UC3.6 | | At [iteration #6](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%236-‐-Search-language-design)
+| | | UC4 | | At [iteration #4](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%234-‐-UI-design)
+| | | UC5.1 | | At [iteration #8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%238---DB)
+| | | UC5.2 | | At [iteration #8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%238---DB)
+| | | UC6.1 | | At [iteration #8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%238---DB)
+| | UC7 | | | At [iteration #7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing)
+| | | QA1 | | At [iteration #7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing)
+| | | QA2 | | At [iteration #7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing)
 | | QA3 | | | At [iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction)
-| | QA4 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
+| | | QA4 | | At [iteration #7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing)
 | | QA5 | | | At [iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction)
-| | QA6 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
+| | | QA6 | | At [iteration #7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing)
 | | QA7 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
-| | QA8 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
+| | | QA8 | | At [iteration #6](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%236-‐-Search-language-design)
 CON1 | | | |
 | | | CON2 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
-| | CON3 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
-| | CRN1 | | | At [iteration #2](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%232)
-| | CRN2 | | | At [iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction)
-CRN3 | | | |
-| | CRN4 | | | At [iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction)
+| | | CON3 | | At [iteration #8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%238---DB)
+| | | CRN1 | | At [iteration #7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing)
+| | | CRN2 | | At [iteration #6](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%236-‐-Search-language-design)
+| | | CRN3 | | At [iteration #8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%238---DB)
+| | | CRN4 | | At [iteration #7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing)
 CRN5 | | | |
-CRN6 | | | |
-CRN7 | | | |
-CRN8 | | | |
-CRN9 | | | |
+| | | CRN6 | | At [iteration #4](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%234-‐-UI-design)
+| | | CRN7 | | At [iteration #4](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%234-‐-UI-design)
+| | CRN8 | | | At [iteration #7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing) 
+| | CRN9 | | | At [iteration #8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%238---DB)
 | | CRN10 | | | At [iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction)
-| | CRN11 | | | At [iteration #2](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%232)
+| | | CRN11 | | At [iteration #4](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%234-‐-UI-design)
 | | | CRN12 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
-| | | CRN13 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
+| | | CRN13 | | At [iteration #8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%238---DB)
 
 ### Latest architecture version summary:
 
