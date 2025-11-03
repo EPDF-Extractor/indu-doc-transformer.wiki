@@ -136,7 +136,7 @@ Not addressed | Partially addressed | Fully Addressed | Details | Last Edit
 | | | CRN7 | | At [iteration #4](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%234-‐-UI-design)
 | | CRN8 | | | At [iteration #7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing) 
 | | CRN9 | | | At [iteration #8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%238---DB)
-| | CRN10 | | | At [iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction)
+| | | CRN10 | | At [iteration #3](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%233-‐-Page-processing-&-Table-extraction)
 | | | CRN11 | | At [iteration #4](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%234-‐-UI-design)
 | | | CRN12 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
 | | | CRN13 | | At [iteration #8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%238---DB)
