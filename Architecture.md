@@ -81,7 +81,7 @@ CRN5 | Hierarchical Modeling | Handling separators, levels, and priorities in ob
 CRN6 | Integration with External Systems | CLI access, JSON/XML/AutomationML exports. | UC5, UF9, UF19.2
 CRN7 | Preview Generation | Efficient rendering of hierarchical previews for large extracted datasets. | UF6
 CRN8 | Image Processing | Ability to extract from vectorized (SVG) and rasterized (JPG) images. | UF14, UF15
-CRN9 | Data Enhancement | Mechanism to enrich objects with attributes and relationships post-extraction. | UF8
+CRN9 | Data Enhancement | Mechanism to add object's attributes and relationships post-extraction. | UF8
 CRN10 | Language Handling | Extraction from tables in different languages. | UF12
 CRN11 | UI Flexibility | Supporting both traditional GUI (tree preview) and chat-like interaction. | UF6, UF13
 CRN12 | Flexibility | System must discover, process, and store all information discovered per object. | UF6.3
@@ -105,7 +105,7 @@ Not addressed | Partially addressed | Fully Addressed | Details | Last Edit
 | | | UC2.3 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
 | | | UC2.4 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
 | | | UC2.5 | | At [iteration #4](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%234-‐-UI-design)
-| | | | UC3.1 | At [iteration #6](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%236-‐-Search-language-design)
+| | | UC3.1 | | At [iteration #6](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%236-‐-Search-language-design)
 | | | UC3.2 | | At [iteration #6](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%236-‐-Search-language-design)
 | | | UC3.3 | | At [iteration #6](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%236-‐-Search-language-design)
 | | | UC3.4 | | At [iteration #6](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%236-‐-Search-language-design)
@@ -124,14 +124,14 @@ Not addressed | Partially addressed | Fully Addressed | Details | Last Edit
 | | | QA6 | | At [iteration #7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing)
 | | QA7 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
 | | | QA8 | | At [iteration #6](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%236-‐-Search-language-design)
-CON1 | | | |
+| | | CON1 | | [here](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/Quality-Plan#dependency-management)
 | | | CON2 | | At [iteration #5](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%235-‐-building-AML)
 | | | CON3 | | At [iteration #8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%238---DB)
 | | | CRN1 | | At [iteration #7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing)
 | | | CRN2 | | At [iteration #6](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%236-‐-Search-language-design)
 | | | CRN3 | | At [iteration #8](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%238---DB)
 | | | CRN4 | | At [iteration #7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing)
-CRN5 | | | |
+| | CRN5 | | | At [iteration #1](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%231)
 | | | CRN6 | | At [iteration #4](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%234-‐-UI-design)
 | | | CRN7 | | At [iteration #4](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%234-‐-UI-design)
 | | CRN8 | | | At [iteration #7](https://github.com/EPDF-Extractor/indu-doc-transformer/wiki/ADD-Iteration-%237---Plugin-Architecture-&-Event-Driven-Processing) 
