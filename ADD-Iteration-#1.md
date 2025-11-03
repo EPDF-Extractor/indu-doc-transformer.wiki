@@ -5,7 +5,7 @@
 
 ### Step 2. Identification of drivers to address.
 
-Iteration goal: CRN1, CRN2, CRN4.
+Iteration goal: CRN1, CRN2, CRN4, CRN5.
 
 System context:
 <img width="1032" alt="image" src="https://github.com/user-attachments/assets/d7e36b14-5c45-443c-b326-4153683271cf" />
@@ -89,4 +89,4 @@ Responsibilities, and Define Interfaces
 iteration goal and achievement of design purpose
 
 #### Partially addressed: 
-UC1.1, UC1.4, UC2.3, UC2.4, UC3.*, UC4, UC5*, QA2-8, CON3, CRN1, CRN2, CRN4, CRN12
+UC1.1, UC1.4, UC2.3, UC2.4, UC3.*, UC4, UC5*, QA2-8, CON3, CRN1, CRN2, CRN4, CRN5, CRN12
