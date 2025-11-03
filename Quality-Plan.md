@@ -60,3 +60,8 @@ Each critical feature should be covered by the appropriate combination of tests 
 ## Change management handling
 
 See [Contributing Guidelines](https://github.com/EPDF-Extractor/indu-doc-transformer/blob/master/CONTRIBUTING.md)
+
+## Dependency management 
+
+Selected libs must be available to use under MIT license. (Requirement UC3)
+A verification is performed using custom github CI/CD hook.
